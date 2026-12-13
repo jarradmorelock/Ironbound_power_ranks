@@ -29,6 +29,20 @@ class ScheduleGuardTests(unittest.TestCase):
         self.assertTrue(is_noon_eastern_schedule(delayed, "7 17 * * 6"))
         self.assertFalse(is_noon_eastern_schedule(delayed, "7 16 * * 6"))
 
+    def test_overnight_saturday_delay(self) -> None:
+        sunday = datetime(2026, 12, 13, 1, 49, tzinfo=EASTERN)
+        self.assertTrue(is_noon_eastern_schedule(sunday, "7 17 * * 6"))
+        self.assertFalse(is_noon_eastern_schedule(sunday, "7 16 * * 6"))
+        dst_sunday = datetime(2026, 11, 1, 8, 0, tzinfo=EASTERN)
+        self.assertTrue(is_noon_eastern_schedule(dst_sunday, "7 16 * * 6"))
+        self.assertFalse(is_noon_eastern_schedule(dst_sunday, "7 17 * * 6"))
+
+    def test_overnight_tuesday_delay(self) -> None:
+        wednesday = datetime(2026, 12, 9, 2, 0, tzinfo=EASTERN)
+        self.assertTrue(is_tuesday_email_schedule(wednesday, "7 16 * * 2"))
+        self.assertFalse(is_tuesday_email_schedule(wednesday, "7 15 * * 2"))
+        self.assertFalse(is_tuesday_email_schedule(wednesday.replace(hour=11), "7 16 * * 2"))
+
     def test_wrong_day_is_rejected(self) -> None:
         sunday = datetime(2026, 9, 6, 12, 7, tzinfo=EASTERN)
         self.assertFalse(is_noon_eastern_schedule(sunday, "7 16 * * 6"))

@@ -57,6 +57,12 @@ def run(
             f"Schedule guard: trigger {trigger!r} is not this week's {intended} "
             f"Eastern schedule ({now:%A %-I:%M %p %Z}); nothing to deliver."
         )
+        _, missed = _scheduled_window(
+            now, scheduled_cron, 1 if email else 5, 11 if email else 12
+        )
+        if missed:
+            print("Correct seasonal trigger missed its delivery window; manual recovery required.")
+            return 1
         return 0
 
     configs = load_leagues()
@@ -125,34 +131,31 @@ def run(
     return 0
 
 
+def _scheduled_window(now: datetime, cron: str | None, weekday: int, hour: int) -> tuple[bool, bool]:
+    """Return (valid delivery, correct seasonal trigger outside its window)."""
+    if not cron:
+        return now.weekday() == weekday and now.hour == hour, False
+    if now.utcoffset() is None:
+        return False, False
+    local = now.astimezone(EASTERN)
+    intended = (local - timedelta(days=(local.weekday() - weekday) % 7)).replace(
+        hour=hour, minute=7, second=0, microsecond=0
+    )
+    utc_hour = (hour - int(intended.utcoffset().total_seconds() // 3600)) % 24
+    if cron.strip() != f"7 {utc_hour} * * {(weekday + 1) % 7}":
+        return False, False
+    valid = intended <= local < intended.replace(minute=0) + timedelta(days=1)
+    return valid, not valid
+
+
 def is_noon_eastern_schedule(now: datetime, scheduled_cron: str | None) -> bool:
-    """Accept the DST-correct noon trigger even when GitHub starts it late."""
-    if now.weekday() != 5:
-        return False
-
-    if not scheduled_cron:
-        return now.hour == 12
-
-    offset = now.utcoffset()
-    if offset is None:
-        return False
-    noon_utc_hour = (12 - int(offset.total_seconds() // 3600)) % 24
-    return scheduled_cron.strip() == f"7 {noon_utc_hour} * * 6"
+    """Accept the correct Saturday trigger until Sunday noon Eastern."""
+    return _scheduled_window(now, scheduled_cron, 5, 12)[0]
 
 
 def is_tuesday_email_schedule(now: datetime, scheduled_cron: str | None) -> bool:
-    """Accept only the DST-correct Tuesday 11:07 a.m. trigger."""
-    if now.weekday() != 1:
-        return False
-
-    if not scheduled_cron:
-        return now.hour == 11
-
-    offset = now.utcoffset()
-    if offset is None:
-        return False
-    eleven_utc_hour = (11 - int(offset.total_seconds() // 3600)) % 24
-    return scheduled_cron.strip() == f"7 {eleven_utc_hour} * * 2"
+    """Accept the correct Tuesday trigger until Wednesday 11 AM Eastern."""
+    return _scheduled_window(now, scheduled_cron, 1, 11)[0]
 
 
 def publish_league(
