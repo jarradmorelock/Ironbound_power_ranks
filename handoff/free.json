@@ -9,110 +9,14 @@
   "official_power_rankings": [
     {
       "components": {
-        "market_percentile": 40.0,
-        "market_points": 5.0,
-        "ros_scoring_percentile": 100.0,
-        "ros_scoring_points": 12.5,
-        "ros_starters_percentile": 100.0,
-        "ros_starters_points": 12.5,
-        "season_results_percentile": 97.5,
-        "season_results_points": 73.12,
-        "weights": {
-          "market": 0.125,
-          "ros_scoring": 0.125,
-          "ros_starters": 0.125,
-          "season_results": 0.75
-        }
-      },
-      "movement": 0,
-      "previous_rank": 1,
-      "rank": 1,
-      "roster_id": 4,
-      "score": 90.6,
-      "team": "The Blacksmith"
-    },
-    {
-      "components": {
-        "market_percentile": 53.3,
-        "market_points": 6.67,
+        "market_percentile": 51.7,
+        "market_points": 6.46,
         "ros_scoring_percentile": 93.3,
         "ros_scoring_points": 11.67,
         "ros_starters_percentile": 93.3,
         "ros_starters_points": 11.67,
-        "season_results_percentile": 94.2,
-        "season_results_points": 70.62,
-        "weights": {
-          "market": 0.125,
-          "ros_scoring": 0.125,
-          "ros_starters": 0.125,
-          "season_results": 0.75
-        }
-      },
-      "movement": 0,
-      "previous_rank": 2,
-      "rank": 2,
-      "roster_id": 8,
-      "score": 89.0,
-      "team": "The #1 Loser"
-    },
-    {
-      "components": {
-        "market_percentile": 85.0,
-        "market_points": 10.62,
-        "ros_scoring_percentile": 80.0,
-        "ros_scoring_points": 10.0,
-        "ros_starters_percentile": 80.0,
-        "ros_starters_points": 10.0,
-        "season_results_percentile": 85.8,
-        "season_results_points": 64.38,
-        "weights": {
-          "market": 0.125,
-          "ros_scoring": 0.125,
-          "ros_starters": 0.125,
-          "season_results": 0.75
-        }
-      },
-      "movement": 0,
-      "previous_rank": 3,
-      "rank": 3,
-      "roster_id": 9,
-      "score": 85.0,
-      "team": "Prescott Pussybacks"
-    },
-    {
-      "components": {
-        "market_percentile": 51.7,
-        "market_points": 6.46,
-        "ros_scoring_percentile": 73.3,
-        "ros_scoring_points": 9.17,
-        "ros_starters_percentile": 73.3,
-        "ros_starters_points": 9.17,
-        "season_results_percentile": 82.5,
-        "season_results_points": 61.88,
-        "weights": {
-          "market": 0.125,
-          "ros_scoring": 0.125,
-          "ros_starters": 0.125,
-          "season_results": 0.75
-        }
-      },
-      "movement": 0,
-      "previous_rank": 4,
-      "rank": 4,
-      "roster_id": 2,
-      "score": 77.5,
-      "team": "Dropswitch Legion MMXXVI"
-    },
-    {
-      "components": {
-        "market_percentile": 55.0,
-        "market_points": 6.88,
-        "ros_scoring_percentile": 60.0,
-        "ros_scoring_points": 7.5,
-        "ros_starters_percentile": 60.0,
-        "ros_starters_points": 7.5,
-        "season_results_percentile": 69.2,
-        "season_results_points": 51.87,
+        "season_results_percentile": 96.7,
+        "season_results_points": 72.5,
         "weights": {
           "market": 0.125,
           "ros_scoring": 0.125,
@@ -121,11 +25,131 @@
         }
       },
       "movement": 1,
-      "previous_rank": 6,
-      "rank": 5,
+      "previous_rank": 2,
+      "rank": 1,
+      "roster_id": 8,
+      "score": 90.6,
+      "team": "The #1 Loser"
+    },
+    {
+      "components": {
+        "market_percentile": 86.7,
+        "market_points": 10.83,
+        "ros_scoring_percentile": 80.0,
+        "ros_scoring_points": 10.0,
+        "ros_starters_percentile": 80.0,
+        "ros_starters_points": 10.0,
+        "season_results_percentile": 92.5,
+        "season_results_points": 69.38,
+        "weights": {
+          "market": 0.125,
+          "ros_scoring": 0.125,
+          "ros_starters": 0.125,
+          "season_results": 0.75
+        }
+      },
+      "movement": 1,
+      "previous_rank": 3,
+      "rank": 2,
+      "roster_id": 9,
+      "score": 90.2,
+      "team": "Prescott Pussybacks"
+    },
+    {
+      "components": {
+        "market_percentile": 40.0,
+        "market_points": 5.0,
+        "ros_scoring_percentile": 100.0,
+        "ros_scoring_points": 12.5,
+        "ros_starters_percentile": 100.0,
+        "ros_starters_points": 12.5,
+        "season_results_percentile": 90.8,
+        "season_results_points": 68.12,
+        "weights": {
+          "market": 0.125,
+          "ros_scoring": 0.125,
+          "ros_starters": 0.125,
+          "season_results": 0.75
+        }
+      },
+      "movement": -2,
+      "previous_rank": 1,
+      "rank": 3,
+      "roster_id": 4,
+      "score": 85.6,
+      "team": "The Blacksmith"
+    },
+    {
+      "components": {
+        "market_percentile": 53.3,
+        "market_points": 6.67,
+        "ros_scoring_percentile": 66.7,
+        "ros_scoring_points": 8.33,
+        "ros_starters_percentile": 66.7,
+        "ros_starters_points": 8.33,
+        "season_results_percentile": 75.0,
+        "season_results_points": 56.25,
+        "weights": {
+          "market": 0.125,
+          "ros_scoring": 0.125,
+          "ros_starters": 0.125,
+          "season_results": 0.75
+        }
+      },
+      "movement": 1,
+      "previous_rank": 5,
+      "rank": 4,
       "roster_id": 6,
-      "score": 66.2,
+      "score": 71.2,
       "team": "Walker Texas Ranger"
+    },
+    {
+      "components": {
+        "market_percentile": 53.3,
+        "market_points": 6.67,
+        "ros_scoring_percentile": 73.3,
+        "ros_scoring_points": 9.17,
+        "ros_starters_percentile": 73.3,
+        "ros_starters_points": 9.17,
+        "season_results_percentile": 73.3,
+        "season_results_points": 55.0,
+        "weights": {
+          "market": 0.125,
+          "ros_scoring": 0.125,
+          "ros_starters": 0.125,
+          "season_results": 0.75
+        }
+      },
+      "movement": -1,
+      "previous_rank": 4,
+      "rank": 5,
+      "roster_id": 2,
+      "score": 70.8,
+      "team": "Dropswitch Legion MMXXVI"
+    },
+    {
+      "components": {
+        "market_percentile": 40.0,
+        "market_points": 5.0,
+        "ros_scoring_percentile": 60.0,
+        "ros_scoring_points": 7.5,
+        "ros_starters_percentile": 60.0,
+        "ros_starters_points": 7.5,
+        "season_results_percentile": 70.0,
+        "season_results_points": 52.5,
+        "weights": {
+          "market": 0.125,
+          "ros_scoring": 0.125,
+          "ros_starters": 0.125,
+          "season_results": 0.75
+        }
+      },
+      "movement": 1,
+      "previous_rank": 7,
+      "rank": 6,
+      "roster_id": 3,
+      "score": 65.0,
+      "team": "🇵🇭 Barangay 828 🇺🇸"
     },
     {
       "components": {
@@ -135,8 +159,8 @@
         "ros_scoring_points": 10.83,
         "ros_starters_percentile": 86.7,
         "ros_starters_points": 10.83,
-        "season_results_percentile": 60.8,
-        "season_results_points": 45.62,
+        "season_results_percentile": 59.2,
+        "season_results_points": 44.38,
         "weights": {
           "market": 0.125,
           "ros_scoring": 0.125,
@@ -145,44 +169,20 @@
         }
       },
       "movement": -1,
-      "previous_rank": 5,
-      "rank": 6,
+      "previous_rank": 6,
+      "rank": 7,
       "roster_id": 13,
-      "score": 63.1,
+      "score": 61.9,
       "team": "nkroeze20"
     },
     {
       "components": {
-        "market_percentile": 41.7,
-        "market_points": 5.21,
+        "market_percentile": 51.7,
+        "market_points": 6.46,
         "ros_scoring_percentile": 53.3,
         "ros_scoring_points": 6.67,
         "ros_starters_percentile": 53.3,
         "ros_starters_points": 6.67,
-        "season_results_percentile": 67.5,
-        "season_results_points": 50.62,
-        "weights": {
-          "market": 0.125,
-          "ros_scoring": 0.125,
-          "ros_starters": 0.125,
-          "season_results": 0.75
-        }
-      },
-      "movement": 1,
-      "previous_rank": 8,
-      "rank": 7,
-      "roster_id": 3,
-      "score": 62.5,
-      "team": "🇵🇭 Barangay 828 🇺🇸"
-    },
-    {
-      "components": {
-        "market_percentile": 55.0,
-        "market_points": 6.88,
-        "ros_scoring_percentile": 66.7,
-        "ros_scoring_points": 8.33,
-        "ros_starters_percentile": 66.7,
-        "ros_starters_points": 8.33,
         "season_results_percentile": 55.8,
         "season_results_points": 41.88,
         "weights": {
@@ -192,17 +192,17 @@
           "season_results": 0.75
         }
       },
-      "movement": -1,
-      "previous_rank": 7,
+      "movement": 0,
+      "previous_rank": 8,
       "rank": 8,
       "roster_id": 15,
-      "score": 57.1,
+      "score": 55.0,
       "team": "Rainman"
     },
     {
       "components": {
-        "market_percentile": 63.3,
-        "market_points": 7.92,
+        "market_percentile": 66.7,
+        "market_points": 8.33,
         "ros_scoring_percentile": 46.7,
         "ros_scoring_points": 5.83,
         "ros_starters_percentile": 46.7,
@@ -220,19 +220,19 @@
       "previous_rank": 9,
       "rank": 9,
       "roster_id": 12,
-      "score": 48.8,
+      "score": 49.2,
       "team": "Mr. Loveland’s Club"
     },
     {
       "components": {
-        "market_percentile": 56.7,
-        "market_points": 7.08,
+        "market_percentile": 55.0,
+        "market_points": 6.88,
         "ros_scoring_percentile": 26.7,
         "ros_scoring_points": 3.33,
         "ros_starters_percentile": 26.7,
         "ros_starters_points": 3.33,
-        "season_results_percentile": 40.0,
-        "season_results_points": 30.0,
+        "season_results_percentile": 37.5,
+        "season_results_points": 28.12,
         "weights": {
           "market": 0.125,
           "ros_scoring": 0.125,
@@ -244,19 +244,19 @@
       "previous_rank": 10,
       "rank": 10,
       "roster_id": 14,
-      "score": 40.4,
+      "score": 38.3,
       "team": "Lemon scented Pearsall"
     },
     {
       "components": {
-        "market_percentile": 48.3,
-        "market_points": 6.04,
+        "market_percentile": 45.0,
+        "market_points": 5.62,
         "ros_scoring_percentile": 33.3,
         "ros_scoring_points": 4.17,
         "ros_starters_percentile": 33.3,
         "ros_starters_points": 4.17,
-        "season_results_percentile": 33.3,
-        "season_results_points": 25.0,
+        "season_results_percentile": 35.8,
+        "season_results_points": 26.87,
         "weights": {
           "market": 0.125,
           "ros_scoring": 0.125,
@@ -268,32 +268,8 @@
       "previous_rank": 11,
       "rank": 11,
       "roster_id": 7,
-      "score": 35.2,
+      "score": 36.7,
       "team": "send picks this way"
-    },
-    {
-      "components": {
-        "market_percentile": 35.0,
-        "market_points": 4.38,
-        "ros_scoring_percentile": 40.0,
-        "ros_scoring_points": 5.0,
-        "ros_starters_percentile": 40.0,
-        "ros_starters_points": 5.0,
-        "season_results_percentile": 17.5,
-        "season_results_points": 13.12,
-        "weights": {
-          "market": 0.125,
-          "ros_scoring": 0.125,
-          "ros_starters": 0.125,
-          "season_results": 0.75
-        }
-      },
-      "movement": 0,
-      "previous_rank": 12,
-      "rank": 12,
-      "roster_id": 1,
-      "score": 22.5,
-      "team": "The Mus𝐂𝐀𝐓eers"
     },
     {
       "components": {
@@ -303,8 +279,8 @@
         "ros_scoring_points": 1.67,
         "ros_starters_percentile": 13.3,
         "ros_starters_points": 1.67,
-        "season_results_percentile": 19.2,
-        "season_results_points": 14.37,
+        "season_results_percentile": 24.2,
+        "season_results_points": 18.12,
         "weights": {
           "market": 0.125,
           "ros_scoring": 0.125,
@@ -312,12 +288,60 @@
           "season_results": 0.75
         }
       },
-      "movement": 0,
+      "movement": 1,
       "previous_rank": 13,
-      "rank": 13,
+      "rank": 12,
       "roster_id": 16,
-      "score": 20.4,
+      "score": 24.2,
       "team": "FullMetalJacketRequired"
+    },
+    {
+      "components": {
+        "market_percentile": 21.7,
+        "market_points": 2.71,
+        "ros_scoring_percentile": 20.0,
+        "ros_scoring_points": 2.5,
+        "ros_starters_percentile": 20.0,
+        "ros_starters_points": 2.5,
+        "season_results_percentile": 20.8,
+        "season_results_points": 15.62,
+        "weights": {
+          "market": 0.125,
+          "ros_scoring": 0.125,
+          "ros_starters": 0.125,
+          "season_results": 0.75
+        }
+      },
+      "movement": 2,
+      "previous_rank": 15,
+      "rank": 13,
+      "roster_id": 5,
+      "score": 20.8,
+      "team": "Campbell's Kneecap Soup"
+    },
+    {
+      "components": {
+        "market_percentile": 41.7,
+        "market_points": 5.21,
+        "ros_scoring_percentile": 40.0,
+        "ros_scoring_points": 5.0,
+        "ros_starters_percentile": 40.0,
+        "ros_starters_points": 5.0,
+        "season_results_percentile": 12.5,
+        "season_results_points": 9.38,
+        "weights": {
+          "market": 0.125,
+          "ros_scoring": 0.125,
+          "ros_starters": 0.125,
+          "season_results": 0.75
+        }
+      },
+      "movement": -2,
+      "previous_rank": 12,
+      "rank": 14,
+      "roster_id": 1,
+      "score": 19.6,
+      "team": "The Mus𝐂𝐀𝐓eers"
     },
     {
       "components": {
@@ -327,8 +351,8 @@
         "ros_scoring_points": 0.83,
         "ros_starters_percentile": 6.7,
         "ros_starters_points": 0.83,
-        "season_results_percentile": 14.2,
-        "season_results_points": 10.62,
+        "season_results_percentile": 9.2,
+        "season_results_points": 6.88,
         "weights": {
           "market": 0.125,
           "ros_scoring": 0.125,
@@ -336,41 +360,17 @@
           "season_results": 0.75
         }
       },
-      "movement": 0,
+      "movement": -1,
       "previous_rank": 14,
-      "rank": 14,
+      "rank": 15,
       "roster_id": 11,
-      "score": 17.9,
+      "score": 14.2,
       "team": "The fraudinals"
     },
     {
       "components": {
-        "market_percentile": 23.3,
-        "market_points": 2.92,
-        "ros_scoring_percentile": 20.0,
-        "ros_scoring_points": 2.5,
-        "ros_starters_percentile": 20.0,
-        "ros_starters_points": 2.5,
-        "season_results_percentile": 15.8,
-        "season_results_points": 11.88,
-        "weights": {
-          "market": 0.125,
-          "ros_scoring": 0.125,
-          "ros_starters": 0.125,
-          "season_results": 0.75
-        }
-      },
-      "movement": 0,
-      "previous_rank": 15,
-      "rank": 15,
-      "roster_id": 5,
-      "score": 17.3,
-      "team": "Campbell's Kneecap Soup"
-    },
-    {
-      "components": {
-        "market_percentile": 51.7,
-        "market_points": 6.46,
+        "market_percentile": 53.3,
+        "market_points": 6.67,
         "ros_scoring_percentile": 0.0,
         "ros_scoring_points": 0.0,
         "ros_starters_percentile": 0.0,
@@ -388,46 +388,56 @@
       "previous_rank": 16,
       "rank": 16,
       "roster_id": 10,
-      "score": 6.5,
+      "score": 6.7,
       "team": "Roadkill"
     }
   ],
   "playoff_odds": [
     {
-      "bye": 32.5,
-      "championship": 24.6,
-      "division": 90.1,
-      "final": 43.7,
-      "playoff": 100.0,
-      "projected_record": "12-2",
-      "roster_id": 4,
-      "team": "The Blacksmith"
-    },
-    {
-      "bye": 67.1,
-      "championship": 26.7,
-      "division": 98.9,
-      "final": 51.1,
+      "bye": 100.0,
+      "championship": 31.0,
+      "division": 0.0,
+      "final": 57.4,
       "playoff": 100.0,
       "projected_record": "12-2",
       "roster_id": 8,
       "team": "The #1 Loser"
     },
     {
-      "bye": 0.2,
-      "championship": 13.9,
-      "division": 9.8,
-      "final": 27.7,
+      "bye": 0.0,
+      "championship": 16.1,
+      "division": 0.0,
+      "final": 29.5,
       "playoff": 100.0,
       "projected_record": "11-3",
       "roster_id": 9,
       "team": "Prescott Pussybacks"
     },
     {
-      "bye": 0.2,
-      "championship": 12.7,
-      "division": 1.1,
-      "final": 26.2,
+      "bye": 0.0,
+      "championship": 19.7,
+      "division": 0.0,
+      "final": 38.2,
+      "playoff": 100.0,
+      "projected_record": "11-3",
+      "roster_id": 4,
+      "team": "The Blacksmith"
+    },
+    {
+      "bye": 0.0,
+      "championship": 9.6,
+      "division": 0.0,
+      "final": 21.5,
+      "playoff": 100.0,
+      "projected_record": "10-4",
+      "roster_id": 6,
+      "team": "Walker Texas Ranger"
+    },
+    {
+      "bye": 0.0,
+      "championship": 9.1,
+      "division": 0.0,
+      "final": 19.0,
       "playoff": 100.0,
       "projected_record": "10-4",
       "roster_id": 2,
@@ -435,40 +445,30 @@
     },
     {
       "bye": 0.0,
-      "championship": 8.2,
-      "division": 45.2,
-      "final": 17.8,
-      "playoff": 87.5,
-      "projected_record": "9-5",
-      "roster_id": 6,
-      "team": "Walker Texas Ranger"
-    },
-    {
-      "bye": 0.0,
-      "championship": 1.4,
+      "championship": 9.6,
       "division": 0.0,
-      "final": 3.6,
-      "playoff": 23.0,
-      "projected_record": "9-5",
-      "roster_id": 13,
-      "team": "nkroeze20"
-    },
-    {
-      "bye": 0.0,
-      "championship": 6.7,
-      "division": 54.8,
-      "final": 15.6,
-      "playoff": 89.5,
+      "final": 22.0,
+      "playoff": 100.0,
       "projected_record": "10-4",
       "roster_id": 3,
       "team": "🇵🇭 Barangay 828 🇺🇸"
     },
     {
       "bye": 0.0,
-      "championship": 5.9,
-      "division": 100.0,
-      "final": 14.3,
+      "championship": 5.0,
+      "division": 0.0,
+      "final": 12.5,
       "playoff": 100.0,
+      "projected_record": "8-6",
+      "roster_id": 13,
+      "team": "nkroeze20"
+    },
+    {
+      "bye": 0.0,
+      "championship": 0.0,
+      "division": 0.0,
+      "final": 0.0,
+      "playoff": 0.0,
       "projected_record": "8-6",
       "roster_id": 15,
       "team": "Rainman"
@@ -479,7 +479,7 @@
       "division": 0.0,
       "final": 0.0,
       "playoff": 0.0,
-      "projected_record": "6-8",
+      "projected_record": "7-7",
       "roster_id": 12,
       "team": "Mr. Loveland’s Club"
     },
@@ -489,7 +489,7 @@
       "division": 0.0,
       "final": 0.0,
       "playoff": 0.0,
-      "projected_record": "6-8",
+      "projected_record": "5-9",
       "roster_id": 14,
       "team": "Lemon scented Pearsall"
     },
@@ -499,19 +499,9 @@
       "division": 0.0,
       "final": 0.0,
       "playoff": 0.0,
-      "projected_record": "4-10",
+      "projected_record": "5-9",
       "roster_id": 7,
       "team": "send picks this way"
-    },
-    {
-      "bye": 0.0,
-      "championship": 0.0,
-      "division": 0.0,
-      "final": 0.0,
-      "playoff": 0.0,
-      "projected_record": "4-10",
-      "roster_id": 1,
-      "team": "The Mus𝐂𝐀𝐓eers"
     },
     {
       "bye": 0.0,
@@ -529,9 +519,9 @@
       "division": 0.0,
       "final": 0.0,
       "playoff": 0.0,
-      "projected_record": "3-11",
-      "roster_id": 11,
-      "team": "The fraudinals"
+      "projected_record": "4-10",
+      "roster_id": 5,
+      "team": "Campbell's Kneecap Soup"
     },
     {
       "bye": 0.0,
@@ -540,8 +530,18 @@
       "final": 0.0,
       "playoff": 0.0,
       "projected_record": "3-11",
-      "roster_id": 5,
-      "team": "Campbell's Kneecap Soup"
+      "roster_id": 1,
+      "team": "The Mus𝐂𝐀𝐓eers"
+    },
+    {
+      "bye": 0.0,
+      "championship": 0.0,
+      "division": 0.0,
+      "final": 0.0,
+      "playoff": 0.0,
+      "projected_record": "3-11",
+      "roster_id": 11,
+      "team": "The fraudinals"
     },
     {
       "bye": 0.0,
@@ -556,315 +556,171 @@
   ],
   "publication_assets": {
     "playoff_forecast": {
-      "bytes": 306786,
+      "bytes": 303926,
       "filename": "unbound_weekly-playoff-forecast.png",
-      "generated_at": "2026-12-08T20:49:25-05:00",
+      "generated_at": "2026-12-16T02:40:54-05:00",
       "media_type": "image/png",
       "owner": "Ironbound_power_ranks",
       "placement_policy": "use supplied graphic unchanged",
       "repo_path": "handoff/assets/unbound_weekly-playoff-forecast.png",
-      "sha256": "60e03092f9d22fc78c29254c57b20faf065afd324f74789e76487a6b643fafbf"
+      "sha256": "773c93893d0ec3615c8387e5b0979e3283b53c35353a05352c2338cd48aad77f"
     },
     "power_rankings": {
-      "bytes": 312401,
+      "bytes": 314533,
       "filename": "unbound_weekly-power-rankings.png",
-      "generated_at": "2026-12-08T20:49:25-05:00",
+      "generated_at": "2026-12-16T02:40:54-05:00",
       "media_type": "image/png",
       "owner": "Ironbound_power_ranks",
       "placement_policy": "use supplied graphic unchanged",
       "repo_path": "handoff/assets/unbound_weekly-power-rankings.png",
-      "sha256": "6837053b4bf5a2ed99a29627fd73604510c3365fc58761230861213e8cf23241"
+      "sha256": "4188002b7bf4e0da1706783f1ff9ace306a5e0438329b03e2289697e0781acfc"
     }
   },
   "publication_key": "unbound_weekly",
   "remaining_schedule_strength": [
     {
-      "average_opponent_index": 90.6,
-      "difficulty_rank": 1,
-      "grade": "F",
-      "opponents": [
-        {
-          "power_index": 90.6,
-          "roster_id": 4,
-          "team": "The Blacksmith",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        4
-      ],
-      "roster_id": 6,
-      "team": "Walker Texas Ranger"
-    },
-    {
-      "average_opponent_index": 89.0,
-      "difficulty_rank": 2,
-      "grade": "D-",
-      "opponents": [
-        {
-          "power_index": 89.0,
-          "roster_id": 8,
-          "team": "The #1 Loser",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        8
-      ],
-      "roster_id": 10,
-      "team": "Roadkill"
-    },
-    {
-      "average_opponent_index": 85.0,
-      "difficulty_rank": 3,
-      "grade": "D-",
-      "opponents": [
-        {
-          "power_index": 85.0,
-          "roster_id": 9,
-          "team": "Prescott Pussybacks",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        9
-      ],
-      "roster_id": 2,
-      "team": "Dropswitch Legion MMXXVI"
-    },
-    {
-      "average_opponent_index": 77.5,
-      "difficulty_rank": 4,
-      "grade": "D",
-      "opponents": [
-        {
-          "power_index": 77.5,
-          "roster_id": 2,
-          "team": "Dropswitch Legion MMXXVI",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        2
-      ],
-      "roster_id": 9,
-      "team": "Prescott Pussybacks"
-    },
-    {
-      "average_opponent_index": 66.2,
-      "difficulty_rank": 5,
-      "grade": "D",
-      "opponents": [
-        {
-          "power_index": 66.2,
-          "roster_id": 6,
-          "team": "Walker Texas Ranger",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        6
-      ],
-      "roster_id": 4,
-      "team": "The Blacksmith"
-    },
-    {
-      "average_opponent_index": 63.1,
-      "difficulty_rank": 6,
-      "grade": "D+",
-      "opponents": [
-        {
-          "power_index": 63.1,
-          "roster_id": 13,
-          "team": "nkroeze20",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        13
-      ],
-      "roster_id": 12,
-      "team": "Mr. Loveland’s Club"
-    },
-    {
-      "average_opponent_index": 62.5,
-      "difficulty_rank": 7,
-      "grade": "D+",
-      "opponents": [
-        {
-          "power_index": 62.5,
-          "roster_id": 3,
-          "team": "🇵🇭 Barangay 828 🇺🇸",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        3
-      ],
-      "roster_id": 15,
-      "team": "Rainman"
-    },
-    {
-      "average_opponent_index": 57.1,
-      "difficulty_rank": 8,
-      "grade": "C",
-      "opponents": [
-        {
-          "power_index": 57.1,
-          "roster_id": 15,
-          "team": "Rainman",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        15
-      ],
-      "roster_id": 3,
-      "team": "🇵🇭 Barangay 828 🇺🇸"
-    },
-    {
-      "average_opponent_index": 48.8,
-      "difficulty_rank": 9,
-      "grade": "C",
-      "opponents": [
-        {
-          "power_index": 48.8,
-          "roster_id": 12,
-          "team": "Mr. Loveland’s Club",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        12
-      ],
-      "roster_id": 13,
-      "team": "nkroeze20"
-    },
-    {
-      "average_opponent_index": 40.4,
-      "difficulty_rank": 10,
-      "grade": "B-",
-      "opponents": [
-        {
-          "power_index": 40.4,
-          "roster_id": 14,
-          "team": "Lemon scented Pearsall",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        14
-      ],
-      "roster_id": 7,
-      "team": "send picks this way"
-    },
-    {
-      "average_opponent_index": 35.2,
-      "difficulty_rank": 11,
-      "grade": "B-",
-      "opponents": [
-        {
-          "power_index": 35.2,
-          "roster_id": 7,
-          "team": "send picks this way",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        7
-      ],
-      "roster_id": 14,
-      "team": "Lemon scented Pearsall"
-    },
-    {
-      "average_opponent_index": 22.5,
-      "difficulty_rank": 12,
-      "grade": "B",
-      "opponents": [
-        {
-          "power_index": 22.5,
-          "roster_id": 1,
-          "team": "The Mus𝐂𝐀𝐓eers",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        1
-      ],
-      "roster_id": 5,
-      "team": "Campbell's Kneecap Soup"
-    },
-    {
-      "average_opponent_index": 20.4,
-      "difficulty_rank": 13,
-      "grade": "B",
-      "opponents": [
-        {
-          "power_index": 20.4,
-          "roster_id": 16,
-          "team": "FullMetalJacketRequired",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        16
-      ],
-      "roster_id": 11,
-      "team": "The fraudinals"
-    },
-    {
-      "average_opponent_index": 17.9,
-      "difficulty_rank": 14,
-      "grade": "A",
-      "opponents": [
-        {
-          "power_index": 17.9,
-          "roster_id": 11,
-          "team": "The fraudinals",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        11
-      ],
-      "roster_id": 16,
-      "team": "FullMetalJacketRequired"
-    },
-    {
-      "average_opponent_index": 17.3,
-      "difficulty_rank": 15,
-      "grade": "A",
-      "opponents": [
-        {
-          "power_index": 17.3,
-          "roster_id": 5,
-          "team": "Campbell's Kneecap Soup",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        5
-      ],
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
       "roster_id": 1,
       "team": "The Mus𝐂𝐀𝐓eers"
     },
     {
-      "average_opponent_index": 6.5,
-      "difficulty_rank": 16,
-      "grade": "A+",
-      "opponents": [
-        {
-          "power_index": 6.5,
-          "roster_id": 10,
-          "team": "Roadkill",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        10
-      ],
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 2,
+      "team": "Dropswitch Legion MMXXVI"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 3,
+      "team": "🇵🇭 Barangay 828 🇺🇸"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 4,
+      "team": "The Blacksmith"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 5,
+      "team": "Campbell's Kneecap Soup"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 6,
+      "team": "Walker Texas Ranger"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 7,
+      "team": "send picks this way"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
       "roster_id": 8,
       "team": "The #1 Loser"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 9,
+      "team": "Prescott Pussybacks"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 10,
+      "team": "Roadkill"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 11,
+      "team": "The fraudinals"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 12,
+      "team": "Mr. Loveland’s Club"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 13,
+      "team": "nkroeze20"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 14,
+      "team": "Lemon scented Pearsall"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 15,
+      "team": "Rainman"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 16,
+      "team": "FullMetalJacketRequired"
     }
   ],
   "schema_version": 3,
@@ -877,250 +733,23 @@
     ],
     "forecast_model": "Elo-adjusted Sleeper ROS scoring projections",
     "forecast_simulations": 10000,
-    "generated_at": "2026-12-08T20:49:25-05:00",
+    "generated_at": "2026-12-16T02:40:54-05:00",
     "league_id": "1339055357728686080",
     "league_key": "free",
     "lineup_sources": [
       "Sleeper ROS scoring projections"
     ],
     "producer": "Ironbound_power_ranks",
-    "ranking_week": 14,
-    "results_through_week": 13,
+    "ranking_week": 15,
+    "results_through_week": 14,
     "ros_projection_weeks": [
-      14,
       15,
       16,
       17
     ],
     "season": 2026,
-    "weekly_matchup_model": "Sleeper projected-optimal legal lineup Monte Carlo",
-    "weekly_matchup_simulations": 10000
+    "weekly_matchup_model": "",
+    "weekly_matchup_simulations": 0
   },
-  "weekly_matchup_forecast": [
-    {
-      "availability_checked": true,
-      "favorite_by": 1.2,
-      "favorite_roster_id": 16,
-      "favorite_team": "FullMetalJacketRequired",
-      "matchup_id": 1,
-      "model": "Sleeper projected-optimal legal lineup Monte Carlo",
-      "optimal_lineup_one": [
-        "11576",
-        "12533",
-        "10229",
-        "12514",
-        "13330",
-        "4983",
-        "5012",
-        "11557"
-      ],
-      "optimal_lineup_two": [
-        "11577",
-        "12469",
-        "10218",
-        "11620",
-        "3214",
-        "4177",
-        "9501",
-        "4046"
-      ],
-      "over_under": 168.0,
-      "projected_margin": -1.3,
-      "projected_score_one": 83.2,
-      "projected_score_two": 84.5,
-      "projected_total": 167.7,
-      "projection_fetched_at": "2026-12-08T20:49:25-05:00",
-      "projection_source": "Sleeper weekly projections scored with league settings",
-      "roster_one": 11,
-      "roster_two": 16,
-      "simulated_margin": -1.2,
-      "simulations": 10000,
-      "spread": 1.0,
-      "team_one": "The fraudinals",
-      "team_two": "FullMetalJacketRequired",
-      "uncertainty_note": "Experimental independent-player normal draws with positional heuristic volatility; no calibrated player/game correlations. Reserve, taxi, and known unavailable players excluded.",
-      "week": 14,
-      "win_probability_one": 46.7
-    },
-    {
-      "availability_checked": true,
-      "favorite_by": 5.3,
-      "favorite_roster_id": 2,
-      "favorite_team": "Dropswitch Legion MMXXVI",
-      "matchup_id": 2,
-      "model": "Sleeper projected-optimal legal lineup Monte Carlo",
-      "optimal_lineup_one": [
-        "12512",
-        "12527",
-        "12501",
-        "12526",
-        "12502",
-        "13345",
-        "7547",
-        "7523"
-      ],
-      "optimal_lineup_two": [
-        "12495",
-        "4147",
-        "7564",
-        "8167",
-        "5844",
-        "7594",
-        "9224",
-        "6804"
-      ],
-      "over_under": 245.5,
-      "projected_margin": 5.5,
-      "projected_score_one": 125.5,
-      "projected_score_two": 120.0,
-      "projected_total": 245.5,
-      "projection_fetched_at": "2026-12-08T20:49:25-05:00",
-      "projection_source": "Sleeper weekly projections scored with league settings",
-      "roster_one": 2,
-      "roster_two": 9,
-      "simulated_margin": 5.3,
-      "simulations": 10000,
-      "spread": 5.5,
-      "team_one": "Dropswitch Legion MMXXVI",
-      "team_two": "Prescott Pussybacks",
-      "uncertainty_note": "Experimental independent-player normal draws with positional heuristic volatility; no calibrated player/game correlations. Reserve, taxi, and known unavailable players excluded.",
-      "week": 14,
-      "win_probability_one": 60.0
-    },
-    {
-      "availability_checked": true,
-      "favorite_by": 83.1,
-      "favorite_roster_id": 8,
-      "favorite_team": "The #1 Loser",
-      "matchup_id": 4,
-      "model": "Sleeper projected-optimal legal lineup Monte Carlo",
-      "optimal_lineup_one": [
-        "4034",
-        "6813",
-        "6794",
-        "9997",
-        "10859",
-        "1466",
-        "4217",
-        "4984"
-      ],
-      "optimal_lineup_two": [
-        "13403",
-        "5995",
-        "13394",
-        "4981",
-        "13322",
-        "6783",
-        "9502",
-        "11563"
-      ],
-      "over_under": 186.5,
-      "projected_margin": 83.0,
-      "projected_score_one": 134.8,
-      "projected_score_two": 51.8,
-      "projected_total": 186.6,
-      "projection_fetched_at": "2026-12-08T20:49:25-05:00",
-      "projection_source": "Sleeper weekly projections scored with league settings",
-      "roster_one": 8,
-      "roster_two": 10,
-      "simulated_margin": 83.1,
-      "simulations": 10000,
-      "spread": 83.0,
-      "team_one": "The #1 Loser",
-      "team_two": "Roadkill",
-      "uncertainty_note": "Experimental independent-player normal draws with positional heuristic volatility; no calibrated player/game correlations. Reserve, taxi, and known unavailable players excluded.",
-      "week": 14,
-      "win_probability_one": 100.0
-    },
-    {
-      "availability_checked": true,
-      "favorite_by": 5.7,
-      "favorite_roster_id": 3,
-      "favorite_team": "🇵🇭 Barangay 828 🇺🇸",
-      "matchup_id": 5,
-      "model": "Sleeper projected-optimal legal lineup Monte Carlo",
-      "optimal_lineup_one": [
-        "11584",
-        "4866",
-        "5846",
-        "8146",
-        "12506",
-        "7543",
-        "8408",
-        "4943"
-      ],
-      "optimal_lineup_two": [
-        "11586",
-        "12534",
-        "7525",
-        "7571",
-        "2505",
-        "6790",
-        "9484",
-        "1166"
-      ],
-      "over_under": 220.0,
-      "projected_margin": 5.7,
-      "projected_score_one": 112.9,
-      "projected_score_two": 107.2,
-      "projected_total": 220.1,
-      "projection_fetched_at": "2026-12-08T20:49:25-05:00",
-      "projection_source": "Sleeper weekly projections scored with league settings",
-      "roster_one": 3,
-      "roster_two": 15,
-      "simulated_margin": 5.7,
-      "simulations": 10000,
-      "spread": 5.5,
-      "team_one": "🇵🇭 Barangay 828 🇺🇸",
-      "team_two": "Rainman",
-      "uncertainty_note": "Experimental independent-player normal draws with positional heuristic volatility; no calibrated player/game correlations. Reserve, taxi, and known unavailable players excluded.",
-      "week": 14,
-      "win_probability_one": 61.4
-    },
-    {
-      "availability_checked": true,
-      "favorite_by": 28.9,
-      "favorite_roster_id": 4,
-      "favorite_team": "The Blacksmith",
-      "matchup_id": 8,
-      "model": "Sleeper projected-optimal legal lineup Monte Carlo",
-      "optimal_lineup_one": [
-        "3198",
-        "5967",
-        "7526",
-        "8148",
-        "12518",
-        "8138",
-        "9221",
-        "9758"
-      ],
-      "optimal_lineup_two": [
-        "11435",
-        "8151",
-        "11632",
-        "12483",
-        "10236",
-        "1479",
-        "9488",
-        "9228"
-      ],
-      "over_under": 258.5,
-      "projected_margin": 28.4,
-      "projected_score_one": 143.4,
-      "projected_score_two": 115.0,
-      "projected_total": 258.4,
-      "projection_fetched_at": "2026-12-08T20:49:25-05:00",
-      "projection_source": "Sleeper weekly projections scored with league settings",
-      "roster_one": 4,
-      "roster_two": 6,
-      "simulated_margin": 28.9,
-      "simulations": 10000,
-      "spread": 29.0,
-      "team_one": "The Blacksmith",
-      "team_two": "Walker Texas Ranger",
-      "uncertainty_note": "Experimental independent-player normal draws with positional heuristic volatility; no calibrated player/game correlations. Reserve, taxi, and known unavailable players excluded.",
-      "week": 14,
-      "win_probability_one": 88.6
-    }
-  ]
+  "weekly_matchup_forecast": []
 }

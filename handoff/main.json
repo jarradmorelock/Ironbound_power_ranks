@@ -33,14 +33,14 @@
     },
     {
       "components": {
-        "market_percentile": 40.0,
-        "market_points": 5.0,
-        "ros_scoring_percentile": 86.7,
-        "ros_scoring_points": 10.83,
-        "ros_starters_percentile": 86.7,
-        "ros_starters_points": 10.83,
-        "season_results_percentile": 86.7,
-        "season_results_points": 65.0,
+        "market_percentile": 41.7,
+        "market_points": 5.21,
+        "ros_scoring_percentile": 100.0,
+        "ros_scoring_points": 12.5,
+        "ros_starters_percentile": 100.0,
+        "ros_starters_points": 12.5,
+        "season_results_percentile": 91.7,
+        "season_results_points": 68.75,
         "weights": {
           "market": 0.125,
           "ros_scoring": 0.125,
@@ -48,45 +48,21 @@
           "season_results": 0.75
         }
       },
-      "movement": 1,
-      "previous_rank": 3,
+      "movement": 0,
+      "previous_rank": 2,
       "rank": 2,
       "roster_id": 1,
-      "score": 80.8,
+      "score": 86.5,
       "team": "The Buckaneers"
     },
     {
       "components": {
-        "market_percentile": 55.0,
-        "market_points": 6.88,
-        "ros_scoring_percentile": 80.0,
-        "ros_scoring_points": 10.0,
-        "ros_starters_percentile": 80.0,
-        "ros_starters_points": 10.0,
-        "season_results_percentile": 80.0,
-        "season_results_points": 60.0,
-        "weights": {
-          "market": 0.125,
-          "ros_scoring": 0.125,
-          "ros_starters": 0.125,
-          "season_results": 0.75
-        }
-      },
-      "movement": 3,
-      "previous_rank": 6,
-      "rank": 3,
-      "roster_id": 3,
-      "score": 76.9,
-      "team": "At least I have chicken"
-    },
-    {
-      "components": {
-        "market_percentile": 40.0,
-        "market_points": 5.0,
-        "ros_scoring_percentile": 60.0,
-        "ros_scoring_points": 7.5,
-        "ros_starters_percentile": 60.0,
-        "ros_starters_points": 7.5,
+        "market_percentile": 35.0,
+        "market_points": 4.38,
+        "ros_scoring_percentile": 73.3,
+        "ros_scoring_points": 9.17,
+        "ros_starters_percentile": 73.3,
+        "ros_starters_points": 9.17,
         "season_results_percentile": 85.0,
         "season_results_points": 63.75,
         "weights": {
@@ -96,45 +72,21 @@
           "season_results": 0.75
         }
       },
-      "movement": 1,
+      "movement": 2,
       "previous_rank": 5,
-      "rank": 4,
-      "roster_id": 7,
-      "score": 76.2,
-      "team": "San Carlos FC"
+      "rank": 3,
+      "roster_id": 15,
+      "score": 77.3,
+      "team": "The Night Sky Hellhawks"
     },
     {
       "components": {
-        "market_percentile": 63.3,
-        "market_points": 7.92,
-        "ros_scoring_percentile": 100.0,
-        "ros_scoring_points": 12.5,
-        "ros_starters_percentile": 100.0,
-        "ros_starters_points": 12.5,
-        "season_results_percentile": 68.3,
-        "season_results_points": 51.25,
-        "weights": {
-          "market": 0.125,
-          "ros_scoring": 0.125,
-          "ros_starters": 0.125,
-          "season_results": 0.75
-        }
-      },
-      "movement": -3,
-      "previous_rank": 2,
-      "rank": 5,
-      "roster_id": 5,
-      "score": 71.7,
-      "team": "Martian Targaryen"
-    },
-    {
-      "components": {
-        "market_percentile": 30.0,
-        "market_points": 3.75,
-        "ros_scoring_percentile": 73.3,
-        "ros_scoring_points": 9.17,
-        "ros_starters_percentile": 73.3,
-        "ros_starters_points": 9.17,
+        "market_percentile": 55.0,
+        "market_points": 6.88,
+        "ros_scoring_percentile": 80.0,
+        "ros_scoring_points": 10.0,
+        "ros_starters_percentile": 80.0,
+        "ros_starters_points": 10.0,
         "season_results_percentile": 75.0,
         "season_results_points": 56.25,
         "weights": {
@@ -144,23 +96,71 @@
           "season_results": 0.75
         }
       },
-      "movement": -2,
+      "movement": 0,
       "previous_rank": 4,
-      "rank": 6,
-      "roster_id": 15,
-      "score": 69.2,
-      "team": "The Night Sky Hellhawks"
+      "rank": 4,
+      "roster_id": 3,
+      "score": 73.1,
+      "team": "At least I have chicken"
     },
     {
       "components": {
-        "market_percentile": 36.7,
-        "market_points": 4.58,
+        "market_percentile": 41.7,
+        "market_points": 5.21,
+        "ros_scoring_percentile": 53.3,
+        "ros_scoring_points": 6.67,
+        "ros_starters_percentile": 53.3,
+        "ros_starters_points": 6.67,
+        "season_results_percentile": 80.0,
+        "season_results_points": 60.0,
+        "weights": {
+          "market": 0.125,
+          "ros_scoring": 0.125,
+          "ros_starters": 0.125,
+          "season_results": 0.75
+        }
+      },
+      "movement": -2,
+      "previous_rank": 3,
+      "rank": 5,
+      "roster_id": 7,
+      "score": 71.9,
+      "team": "San Carlos FC"
+    },
+    {
+      "components": {
+        "market_percentile": 63.3,
+        "market_points": 7.92,
+        "ros_scoring_percentile": 86.7,
+        "ros_scoring_points": 10.83,
+        "ros_starters_percentile": 86.7,
+        "ros_starters_points": 10.83,
+        "season_results_percentile": 56.7,
+        "season_results_points": 42.5,
+        "weights": {
+          "market": 0.125,
+          "ros_scoring": 0.125,
+          "ros_starters": 0.125,
+          "season_results": 0.75
+        }
+      },
+      "movement": 0,
+      "previous_rank": 6,
+      "rank": 6,
+      "roster_id": 5,
+      "score": 61.2,
+      "team": "Martian Targaryen"
+    },
+    {
+      "components": {
+        "market_percentile": 35.0,
+        "market_points": 4.38,
         "ros_scoring_percentile": 66.7,
         "ros_scoring_points": 8.33,
         "ros_starters_percentile": 66.7,
         "ros_starters_points": 8.33,
-        "season_results_percentile": 61.7,
-        "season_results_points": 46.25,
+        "season_results_percentile": 58.3,
+        "season_results_points": 43.75,
         "weights": {
           "market": 0.125,
           "ros_scoring": 0.125,
@@ -171,32 +171,8 @@
       "movement": 1,
       "previous_rank": 8,
       "rank": 7,
-      "roster_id": 6,
-      "score": 59.2,
-      "team": "The Frozen Tundraners"
-    },
-    {
-      "components": {
-        "market_percentile": 36.7,
-        "market_points": 4.58,
-        "ros_scoring_percentile": 53.3,
-        "ros_scoring_points": 6.67,
-        "ros_starters_percentile": 53.3,
-        "ros_starters_points": 6.67,
-        "season_results_percentile": 51.7,
-        "season_results_points": 38.75,
-        "weights": {
-          "market": 0.125,
-          "ros_scoring": 0.125,
-          "ros_starters": 0.125,
-          "season_results": 0.75
-        }
-      },
-      "movement": 1,
-      "previous_rank": 9,
-      "rank": 8,
       "roster_id": 9,
-      "score": 50.0,
+      "score": 56.5,
       "team": "Scenic City Beavers"
     },
     {
@@ -207,8 +183,8 @@
         "ros_scoring_points": 5.83,
         "ros_starters_percentile": 46.7,
         "ros_starters_points": 5.83,
-        "season_results_percentile": 48.3,
-        "season_results_points": 36.25,
+        "season_results_percentile": 53.3,
+        "season_results_points": 40.0,
         "weights": {
           "market": 0.125,
           "ros_scoring": 0.125,
@@ -216,11 +192,11 @@
           "season_results": 0.75
         }
       },
-      "movement": -2,
-      "previous_rank": 7,
-      "rank": 9,
+      "movement": 1,
+      "previous_rank": 9,
+      "rank": 8,
       "roster_id": 11,
-      "score": 49.8,
+      "score": 53.5,
       "team": "The Baratheon Nail-Biters"
     },
     {
@@ -231,8 +207,8 @@
         "ros_scoring_points": 4.17,
         "ros_starters_percentile": 33.3,
         "ros_starters_points": 4.17,
-        "season_results_percentile": 43.3,
-        "season_results_points": 32.5,
+        "season_results_percentile": 48.3,
+        "season_results_points": 36.25,
         "weights": {
           "market": 0.125,
           "ros_scoring": 0.125,
@@ -240,21 +216,69 @@
           "season_results": 0.75
         }
       },
-      "movement": 0,
+      "movement": 1,
       "previous_rank": 10,
-      "rank": 10,
+      "rank": 9,
       "roster_id": 14,
-      "score": 47.1,
+      "score": 50.8,
       "team": "The Cheek Seekers"
+    },
+    {
+      "components": {
+        "market_percentile": 36.7,
+        "market_points": 4.58,
+        "ros_scoring_percentile": 60.0,
+        "ros_scoring_points": 7.5,
+        "ros_starters_percentile": 60.0,
+        "ros_starters_points": 7.5,
+        "season_results_percentile": 50.0,
+        "season_results_points": 37.5,
+        "weights": {
+          "market": 0.125,
+          "ros_scoring": 0.125,
+          "ros_starters": 0.125,
+          "season_results": 0.75
+        }
+      },
+      "movement": -3,
+      "previous_rank": 7,
+      "rank": 10,
+      "roster_id": 6,
+      "score": 49.6,
+      "team": "The Frozen Tundraners"
+    },
+    {
+      "components": {
+        "market_percentile": 50.0,
+        "market_points": 6.25,
+        "ros_scoring_percentile": 40.0,
+        "ros_scoring_points": 5.0,
+        "ros_starters_percentile": 40.0,
+        "ros_starters_points": 5.0,
+        "season_results_percentile": 29.2,
+        "season_results_points": 21.88,
+        "weights": {
+          "market": 0.125,
+          "ros_scoring": 0.125,
+          "ros_starters": 0.125,
+          "season_results": 0.75
+        }
+      },
+      "movement": 1,
+      "previous_rank": 12,
+      "rank": 11,
+      "roster_id": 12,
+      "score": 33.1,
+      "team": "Blue Moose"
     },
     {
       "components": {
         "market_percentile": 38.3,
         "market_points": 4.79,
-        "ros_scoring_percentile": 13.3,
-        "ros_scoring_points": 1.67,
-        "ros_starters_percentile": 13.3,
-        "ros_starters_points": 1.67,
+        "ros_scoring_percentile": 10.0,
+        "ros_scoring_points": 1.25,
+        "ros_starters_percentile": 10.0,
+        "ros_starters_points": 1.25,
         "season_results_percentile": 30.0,
         "season_results_points": 22.5,
         "weights": {
@@ -264,23 +288,23 @@
           "season_results": 0.75
         }
       },
-      "movement": 2,
-      "previous_rank": 13,
-      "rank": 11,
+      "movement": -1,
+      "previous_rank": 11,
+      "rank": 12,
       "roster_id": 4,
-      "score": 29.0,
+      "score": 28.5,
       "team": "Granite Mountain Drakes"
     },
     {
       "components": {
         "market_percentile": 56.7,
         "market_points": 7.08,
-        "ros_scoring_percentile": 40.0,
-        "ros_scoring_points": 5.0,
-        "ros_starters_percentile": 40.0,
-        "ros_starters_points": 5.0,
-        "season_results_percentile": 20.0,
-        "season_results_points": 15.0,
+        "ros_scoring_percentile": 10.0,
+        "ros_scoring_points": 1.25,
+        "ros_starters_percentile": 10.0,
+        "ros_starters_points": 1.25,
+        "season_results_percentile": 20.8,
+        "season_results_points": 15.62,
         "weights": {
           "market": 0.125,
           "ros_scoring": 0.125,
@@ -289,22 +313,22 @@
         }
       },
       "movement": 0,
-      "previous_rank": 12,
-      "rank": 12,
-      "roster_id": 12,
-      "score": 27.1,
-      "team": "Blue Moose"
+      "previous_rank": 13,
+      "rank": 13,
+      "roster_id": 16,
+      "score": 24.0,
+      "team": "The Mad Hatters FC"
     },
     {
       "components": {
-        "market_percentile": 56.7,
-        "market_points": 7.08,
+        "market_percentile": 43.3,
+        "market_points": 5.42,
         "ros_scoring_percentile": 20.0,
         "ros_scoring_points": 2.5,
         "ros_starters_percentile": 20.0,
         "ros_starters_points": 2.5,
-        "season_results_percentile": 21.7,
-        "season_results_points": 16.25,
+        "season_results_percentile": 11.7,
+        "season_results_points": 8.75,
         "weights": {
           "market": 0.125,
           "ros_scoring": 0.125,
@@ -312,12 +336,12 @@
           "season_results": 0.75
         }
       },
-      "movement": -2,
-      "previous_rank": 11,
-      "rank": 13,
-      "roster_id": 16,
-      "score": 25.8,
-      "team": "The Mad Hatters FC"
+      "movement": 2,
+      "previous_rank": 16,
+      "rank": 14,
+      "roster_id": 10,
+      "score": 16.7,
+      "team": "The #1 Loser"
     },
     {
       "components": {
@@ -327,8 +351,8 @@
         "ros_scoring_points": 3.33,
         "ros_starters_percentile": 26.7,
         "ros_starters_points": 3.33,
-        "season_results_percentile": 10.0,
-        "season_results_points": 7.5,
+        "season_results_percentile": 5.0,
+        "season_results_points": 3.75,
         "weights": {
           "market": 0.125,
           "ros_scoring": 0.125,
@@ -336,11 +360,11 @@
           "season_results": 0.75
         }
       },
-      "movement": 0,
+      "movement": -1,
       "previous_rank": 14,
-      "rank": 14,
+      "rank": 15,
       "roster_id": 13,
-      "score": 18.8,
+      "score": 15.0,
       "team": "Mormonts of Bear Island"
     },
     {
@@ -351,30 +375,6 @@
         "ros_scoring_points": 0.0,
         "ros_starters_percentile": 0.0,
         "ros_starters_points": 0.0,
-        "season_results_percentile": 13.3,
-        "season_results_points": 10.0,
-        "weights": {
-          "market": 0.125,
-          "ros_scoring": 0.125,
-          "ros_starters": 0.125,
-          "season_results": 0.75
-        }
-      },
-      "movement": 0,
-      "previous_rank": 15,
-      "rank": 15,
-      "roster_id": 2,
-      "score": 13.8,
-      "team": "Pikeville Strip Miners"
-    },
-    {
-      "components": {
-        "market_percentile": 43.3,
-        "market_points": 5.42,
-        "ros_scoring_percentile": 6.7,
-        "ros_scoring_points": 0.83,
-        "ros_starters_percentile": 6.7,
-        "ros_starters_points": 0.83,
         "season_results_percentile": 6.7,
         "season_results_points": 5.0,
         "weights": {
@@ -384,20 +384,20 @@
           "season_results": 0.75
         }
       },
-      "movement": 0,
-      "previous_rank": 16,
+      "movement": -1,
+      "previous_rank": 15,
       "rank": 16,
-      "roster_id": 10,
-      "score": 11.2,
-      "team": "The #1 Loser"
+      "roster_id": 2,
+      "score": 8.8,
+      "team": "Pikeville Strip Miners"
     }
   ],
   "playoff_odds": [
     {
       "bye": 100.0,
-      "championship": 33.7,
-      "division": 100.0,
-      "final": 60.1,
+      "championship": 34.9,
+      "division": 0.0,
+      "final": 60.8,
       "playoff": 100.0,
       "projected_record": "13-1",
       "roster_id": 8,
@@ -405,9 +405,9 @@
     },
     {
       "bye": 0.0,
-      "championship": 15.9,
-      "division": 98.2,
-      "final": 31.7,
+      "championship": 16.7,
+      "division": 0.0,
+      "final": 33.1,
       "playoff": 100.0,
       "projected_record": "10-4",
       "roster_id": 1,
@@ -415,9 +415,19 @@
     },
     {
       "bye": 0.0,
-      "championship": 11.0,
-      "division": 30.6,
-      "final": 23.8,
+      "championship": 13.1,
+      "division": 0.0,
+      "final": 26.5,
+      "playoff": 100.0,
+      "projected_record": "9-5",
+      "roster_id": 15,
+      "team": "The Night Sky Hellhawks"
+    },
+    {
+      "bye": 0.0,
+      "championship": 8.8,
+      "division": 0.0,
+      "final": 20.0,
       "playoff": 100.0,
       "projected_record": "9-5",
       "roster_id": 3,
@@ -425,73 +435,73 @@
     },
     {
       "bye": 0.0,
-      "championship": 13.0,
-      "division": 69.4,
-      "final": 27.0,
+      "championship": 11.5,
+      "division": 0.0,
+      "final": 24.9,
       "playoff": 100.0,
-      "projected_record": "10-4",
+      "projected_record": "9-5",
       "roster_id": 7,
       "team": "San Carlos FC"
     },
     {
       "bye": 0.0,
-      "championship": 7.1,
-      "division": 1.8,
-      "final": 15.8,
-      "playoff": 72.8,
-      "projected_record": "9-5",
+      "championship": 0.0,
+      "division": 0.0,
+      "final": 0.0,
+      "playoff": 0.0,
+      "projected_record": "8-6",
       "roster_id": 5,
       "team": "Martian Targaryen"
     },
     {
       "bye": 0.0,
-      "championship": 10.1,
+      "championship": 8.7,
       "division": 0.0,
-      "final": 20.0,
-      "playoff": 87.4,
-      "projected_record": "9-5",
-      "roster_id": 15,
-      "team": "The Night Sky Hellhawks"
-    },
-    {
-      "bye": 0.0,
-      "championship": 6.9,
-      "division": 88.1,
-      "final": 15.5,
-      "playoff": 89.6,
-      "projected_record": "8-6",
-      "roster_id": 6,
-      "team": "The Frozen Tundraners"
-    },
-    {
-      "bye": 0.0,
-      "championship": 0.8,
-      "division": 0.0,
-      "final": 1.6,
-      "playoff": 9.9,
+      "final": 20.8,
+      "playoff": 100.0,
       "projected_record": "8-6",
       "roster_id": 9,
       "team": "Scenic City Beavers"
     },
     {
       "bye": 0.0,
-      "championship": 0.9,
+      "championship": 0.0,
       "division": 0.0,
-      "final": 2.3,
-      "playoff": 16.8,
-      "projected_record": "7-7",
+      "final": 0.0,
+      "playoff": 0.0,
+      "projected_record": "8-6",
       "roster_id": 11,
       "team": "The Baratheon Nail-Biters"
     },
     {
       "bye": 0.0,
-      "championship": 0.7,
-      "division": 11.9,
-      "final": 2.2,
-      "playoff": 23.6,
+      "championship": 0.0,
+      "division": 0.0,
+      "final": 0.0,
+      "playoff": 0.0,
       "projected_record": "8-6",
       "roster_id": 14,
       "team": "The Cheek Seekers"
+    },
+    {
+      "bye": 0.0,
+      "championship": 6.3,
+      "division": 0.0,
+      "final": 13.8,
+      "playoff": 100.0,
+      "projected_record": "8-6",
+      "roster_id": 6,
+      "team": "The Frozen Tundraners"
+    },
+    {
+      "bye": 0.0,
+      "championship": 0.0,
+      "division": 0.0,
+      "final": 0.0,
+      "playoff": 0.0,
+      "projected_record": "4-10",
+      "roster_id": 12,
+      "team": "Blue Moose"
     },
     {
       "bye": 0.0,
@@ -510,8 +520,8 @@
       "final": 0.0,
       "playoff": 0.0,
       "projected_record": "4-10",
-      "roster_id": 12,
-      "team": "Blue Moose"
+      "roster_id": 16,
+      "team": "The Mad Hatters FC"
     },
     {
       "bye": 0.0,
@@ -519,9 +529,9 @@
       "division": 0.0,
       "final": 0.0,
       "playoff": 0.0,
-      "projected_record": "4-10",
-      "roster_id": 16,
-      "team": "The Mad Hatters FC"
+      "projected_record": "3-11",
+      "roster_id": 10,
+      "team": "The #1 Loser"
     },
     {
       "bye": 0.0,
@@ -542,329 +552,175 @@
       "projected_record": "3-11",
       "roster_id": 2,
       "team": "Pikeville Strip Miners"
-    },
-    {
-      "bye": 0.0,
-      "championship": 0.0,
-      "division": 0.0,
-      "final": 0.0,
-      "playoff": 0.0,
-      "projected_record": "2-12",
-      "roster_id": 10,
-      "team": "The #1 Loser"
     }
   ],
   "publication_assets": {
     "playoff_forecast": {
-      "bytes": 306872,
+      "bytes": 306152,
       "filename": "ironbound_weekly-playoff-forecast.png",
-      "generated_at": "2026-12-08T20:49:25-05:00",
+      "generated_at": "2026-12-16T02:40:54-05:00",
       "media_type": "image/png",
       "owner": "Ironbound_power_ranks",
       "placement_policy": "use supplied graphic unchanged",
       "repo_path": "handoff/assets/ironbound_weekly-playoff-forecast.png",
-      "sha256": "9a19110e8b8d9dacdb0b31f01b335074cbc84b42ed4aac20558179e6799a5612"
+      "sha256": "e448e0e7e1bc9873cf9cfb09c929e96eeeb9372c49e08d7e2e8ce750f2280e63"
     },
     "power_rankings": {
-      "bytes": 318856,
+      "bytes": 318691,
       "filename": "ironbound_weekly-power-rankings.png",
-      "generated_at": "2026-12-08T20:49:25-05:00",
+      "generated_at": "2026-12-16T02:40:54-05:00",
       "media_type": "image/png",
       "owner": "Ironbound_power_ranks",
       "placement_policy": "use supplied graphic unchanged",
       "repo_path": "handoff/assets/ironbound_weekly-power-rankings.png",
-      "sha256": "bde3247233bfcf20f117dcc07668b72bd9ed42d03ab71da11dc38db63dc22a4d"
+      "sha256": "0a95f9be5b064529150a4ba68f84e46727c77ac5a4e19c3c7f2ac6251f088303"
     }
   },
   "publication_key": "ironbound_weekly",
   "remaining_schedule_strength": [
     {
-      "average_opponent_index": 93.5,
-      "difficulty_rank": 1,
-      "grade": "F",
-      "opponents": [
-        {
-          "power_index": 93.5,
-          "roster_id": 8,
-          "team": "Madtown Coyotes",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        8
-      ],
-      "roster_id": 16,
-      "team": "The Mad Hatters FC"
-    },
-    {
-      "average_opponent_index": 80.8,
-      "difficulty_rank": 2,
-      "grade": "D-",
-      "opponents": [
-        {
-          "power_index": 80.8,
-          "roster_id": 1,
-          "team": "The Buckaneers",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        1
-      ],
-      "roster_id": 2,
-      "team": "Pikeville Strip Miners"
-    },
-    {
-      "average_opponent_index": 76.9,
-      "difficulty_rank": 3,
-      "grade": "D-",
-      "opponents": [
-        {
-          "power_index": 76.9,
-          "roster_id": 3,
-          "team": "At least I have chicken",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        3
-      ],
-      "roster_id": 15,
-      "team": "The Night Sky Hellhawks"
-    },
-    {
-      "average_opponent_index": 76.2,
-      "difficulty_rank": 4,
-      "grade": "D",
-      "opponents": [
-        {
-          "power_index": 76.2,
-          "roster_id": 7,
-          "team": "San Carlos FC",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        7
-      ],
-      "roster_id": 10,
-      "team": "The #1 Loser"
-    },
-    {
-      "average_opponent_index": 71.7,
-      "difficulty_rank": 5,
-      "grade": "D",
-      "opponents": [
-        {
-          "power_index": 71.7,
-          "roster_id": 5,
-          "team": "Martian Targaryen",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        5
-      ],
-      "roster_id": 11,
-      "team": "The Baratheon Nail-Biters"
-    },
-    {
-      "average_opponent_index": 69.2,
-      "difficulty_rank": 6,
-      "grade": "D+",
-      "opponents": [
-        {
-          "power_index": 69.2,
-          "roster_id": 15,
-          "team": "The Night Sky Hellhawks",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        15
-      ],
-      "roster_id": 3,
-      "team": "At least I have chicken"
-    },
-    {
-      "average_opponent_index": 59.2,
-      "difficulty_rank": 7,
-      "grade": "D+",
-      "opponents": [
-        {
-          "power_index": 59.2,
-          "roster_id": 6,
-          "team": "The Frozen Tundraners",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        6
-      ],
-      "roster_id": 9,
-      "team": "Scenic City Beavers"
-    },
-    {
-      "average_opponent_index": 50.0,
-      "difficulty_rank": 8,
-      "grade": "C",
-      "opponents": [
-        {
-          "power_index": 50.0,
-          "roster_id": 9,
-          "team": "Scenic City Beavers",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        9
-      ],
-      "roster_id": 6,
-      "team": "The Frozen Tundraners"
-    },
-    {
-      "average_opponent_index": 49.8,
-      "difficulty_rank": 9,
-      "grade": "C",
-      "opponents": [
-        {
-          "power_index": 49.8,
-          "roster_id": 11,
-          "team": "The Baratheon Nail-Biters",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        11
-      ],
-      "roster_id": 5,
-      "team": "Martian Targaryen"
-    },
-    {
-      "average_opponent_index": 47.1,
-      "difficulty_rank": 10,
-      "grade": "B-",
-      "opponents": [
-        {
-          "power_index": 47.1,
-          "roster_id": 14,
-          "team": "The Cheek Seekers",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        14
-      ],
-      "roster_id": 4,
-      "team": "Granite Mountain Drakes"
-    },
-    {
-      "average_opponent_index": 29.0,
-      "difficulty_rank": 11,
-      "grade": "B-",
-      "opponents": [
-        {
-          "power_index": 29.0,
-          "roster_id": 4,
-          "team": "Granite Mountain Drakes",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        4
-      ],
-      "roster_id": 14,
-      "team": "The Cheek Seekers"
-    },
-    {
-      "average_opponent_index": 27.1,
-      "difficulty_rank": 12,
-      "grade": "B",
-      "opponents": [
-        {
-          "power_index": 27.1,
-          "roster_id": 12,
-          "team": "Blue Moose",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        12
-      ],
-      "roster_id": 13,
-      "team": "Mormonts of Bear Island"
-    },
-    {
-      "average_opponent_index": 25.8,
-      "difficulty_rank": 13,
-      "grade": "B",
-      "opponents": [
-        {
-          "power_index": 25.8,
-          "roster_id": 16,
-          "team": "The Mad Hatters FC",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        16
-      ],
-      "roster_id": 8,
-      "team": "Madtown Coyotes"
-    },
-    {
-      "average_opponent_index": 18.8,
-      "difficulty_rank": 14,
-      "grade": "A",
-      "opponents": [
-        {
-          "power_index": 18.8,
-          "roster_id": 13,
-          "team": "Mormonts of Bear Island",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        13
-      ],
-      "roster_id": 12,
-      "team": "Blue Moose"
-    },
-    {
-      "average_opponent_index": 13.8,
-      "difficulty_rank": 15,
-      "grade": "A",
-      "opponents": [
-        {
-          "power_index": 13.8,
-          "roster_id": 2,
-          "team": "Pikeville Strip Miners",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        2
-      ],
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
       "roster_id": 1,
       "team": "The Buckaneers"
     },
     {
-      "average_opponent_index": 11.2,
-      "difficulty_rank": 16,
-      "grade": "A+",
-      "opponents": [
-        {
-          "power_index": 11.2,
-          "roster_id": 10,
-          "team": "The #1 Loser",
-          "week": 14
-        }
-      ],
-      "remaining_opponents": [
-        10
-      ],
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 2,
+      "team": "Pikeville Strip Miners"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 3,
+      "team": "At least I have chicken"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 4,
+      "team": "Granite Mountain Drakes"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 5,
+      "team": "Martian Targaryen"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 6,
+      "team": "The Frozen Tundraners"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
       "roster_id": 7,
       "team": "San Carlos FC"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 8,
+      "team": "Madtown Coyotes"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 9,
+      "team": "Scenic City Beavers"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 10,
+      "team": "The #1 Loser"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 11,
+      "team": "The Baratheon Nail-Biters"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 12,
+      "team": "Blue Moose"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 13,
+      "team": "Mormonts of Bear Island"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 14,
+      "team": "The Cheek Seekers"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 15,
+      "team": "The Night Sky Hellhawks"
+    },
+    {
+      "average_opponent_index": null,
+      "difficulty_rank": null,
+      "grade": null,
+      "opponents": [],
+      "remaining_opponents": [],
+      "roster_id": 16,
+      "team": "The Mad Hatters FC"
     }
   ],
   "schema_version": 3,
@@ -877,245 +733,19 @@
     ],
     "forecast_model": "Elo-adjusted Dynasty Daddy ROS",
     "forecast_simulations": 10000,
-    "generated_at": "2026-12-08T20:49:25-05:00",
+    "generated_at": "2026-12-16T02:40:54-05:00",
     "league_id": "1314016187998294016",
     "league_key": "main",
     "lineup_sources": [
       "Dynasty Daddy ROS"
     ],
     "producer": "Ironbound_power_ranks",
-    "ranking_week": 14,
-    "results_through_week": 13,
+    "ranking_week": 15,
+    "results_through_week": 14,
     "ros_projection_weeks": [],
     "season": 2026,
-    "weekly_matchup_model": "Sleeper projected-optimal legal lineup Monte Carlo",
-    "weekly_matchup_simulations": 10000
+    "weekly_matchup_model": "",
+    "weekly_matchup_simulations": 0
   },
-  "weekly_matchup_forecast": [
-    {
-      "availability_checked": true,
-      "favorite_by": 30.0,
-      "favorite_roster_id": 12,
-      "favorite_team": "Blue Moose",
-      "matchup_id": 2,
-      "model": "Sleeper projected-optimal legal lineup Monte Carlo",
-      "optimal_lineup_one": [
-        "5850",
-        "7611",
-        "5846",
-        "8121",
-        "2505",
-        "9224",
-        "9509",
-        "4892"
-      ],
-      "optimal_lineup_two": [
-        "13305",
-        "4663",
-        "11625",
-        "13296",
-        "9482",
-        "6819",
-        "8146",
-        "9228"
-      ],
-      "over_under": 187.5,
-      "projected_margin": 30.1,
-      "projected_score_one": 108.9,
-      "projected_score_two": 78.8,
-      "projected_total": 187.7,
-      "projection_fetched_at": "2026-12-08T20:49:25-05:00",
-      "projection_source": "Sleeper weekly projections scored with league settings",
-      "roster_one": 12,
-      "roster_two": 13,
-      "simulated_margin": 30.0,
-      "simulations": 10000,
-      "spread": 30.0,
-      "team_one": "Blue Moose",
-      "team_two": "Mormonts of Bear Island",
-      "uncertainty_note": "Experimental independent-player normal draws with positional heuristic volatility; no calibrated player/game correlations. Reserve, taxi, and known unavailable players excluded.",
-      "week": 14,
-      "win_probability_one": 95.9
-    },
-    {
-      "availability_checked": true,
-      "favorite_by": 66.7,
-      "favorite_roster_id": 8,
-      "favorite_team": "Madtown Coyotes",
-      "matchup_id": 3,
-      "model": "Sleeper projected-optimal legal lineup Monte Carlo",
-      "optimal_lineup_one": [
-        "8151",
-        "9221",
-        "10213",
-        "12501",
-        "5844",
-        "12526",
-        "8144",
-        "9758"
-      ],
-      "optimal_lineup_two": [
-        "13337",
-        "4147",
-        "13274",
-        "13285",
-        "12506",
-        "13346",
-        "9501",
-        "6797"
-      ],
-      "over_under": 222.0,
-      "projected_margin": 66.7,
-      "projected_score_one": 144.3,
-      "projected_score_two": 77.6,
-      "projected_total": 221.9,
-      "projection_fetched_at": "2026-12-08T20:49:25-05:00",
-      "projection_source": "Sleeper weekly projections scored with league settings",
-      "roster_one": 8,
-      "roster_two": 16,
-      "simulated_margin": 66.7,
-      "simulations": 10000,
-      "spread": 66.5,
-      "team_one": "Madtown Coyotes",
-      "team_two": "The Mad Hatters FC",
-      "uncertainty_note": "Experimental independent-player normal draws with positional heuristic volatility; no calibrated player/game correlations. Reserve, taxi, and known unavailable players excluded.",
-      "week": 14,
-      "win_probability_one": 100.0
-    },
-    {
-      "availability_checked": true,
-      "favorite_by": 31.7,
-      "favorite_roster_id": 14,
-      "favorite_team": "The Cheek Seekers",
-      "matchup_id": 4,
-      "model": "Sleeper projected-optimal legal lineup Monte Carlo",
-      "optimal_lineup_one": [
-        "11579",
-        "12474",
-        "12718",
-        "8135",
-        "4033",
-        "12489",
-        "12533",
-        "11562"
-      ],
-      "optimal_lineup_two": [
-        "12512",
-        "13345",
-        "12514",
-        "13279",
-        "3271",
-        "13298",
-        "9753",
-        "1373"
-      ],
-      "over_under": 192.0,
-      "projected_margin": -31.7,
-      "projected_score_one": 80.1,
-      "projected_score_two": 111.8,
-      "projected_total": 191.9,
-      "projection_fetched_at": "2026-12-08T20:49:25-05:00",
-      "projection_source": "Sleeper weekly projections scored with league settings",
-      "roster_one": 4,
-      "roster_two": 14,
-      "simulated_margin": -31.7,
-      "simulations": 10000,
-      "spread": 31.5,
-      "team_one": "Granite Mountain Drakes",
-      "team_two": "The Cheek Seekers",
-      "uncertainty_note": "Experimental independent-player normal draws with positional heuristic volatility; no calibrated player/game correlations. Reserve, taxi, and known unavailable players excluded.",
-      "week": 14,
-      "win_probability_one": 3.0
-    },
-    {
-      "availability_checked": true,
-      "favorite_by": 12.3,
-      "favorite_roster_id": 5,
-      "favorite_team": "Martian Targaryen",
-      "matchup_id": 5,
-      "model": "Sleeper projected-optimal legal lineup Monte Carlo",
-      "optimal_lineup_one": [
-        "6790",
-        "8228",
-        "4983",
-        "7525",
-        "10859",
-        "12518",
-        "7547",
-        "4046"
-      ],
-      "optimal_lineup_two": [
-        "12469",
-        "12507",
-        "11635",
-        "12499",
-        "8131",
-        "12519",
-        "12534",
-        "11560"
-      ],
-      "over_under": 234.0,
-      "projected_margin": 12.4,
-      "projected_score_one": 123.1,
-      "projected_score_two": 110.7,
-      "projected_total": 233.8,
-      "projection_fetched_at": "2026-12-08T20:49:25-05:00",
-      "projection_source": "Sleeper weekly projections scored with league settings",
-      "roster_one": 5,
-      "roster_two": 11,
-      "simulated_margin": 12.3,
-      "simulations": 10000,
-      "spread": 12.5,
-      "team_one": "Martian Targaryen",
-      "team_two": "The Baratheon Nail-Biters",
-      "uncertainty_note": "Experimental independent-player normal draws with positional heuristic volatility; no calibrated player/game correlations. Reserve, taxi, and known unavailable players excluded.",
-      "week": 14,
-      "win_probability_one": 72.5
-    },
-    {
-      "availability_checked": true,
-      "favorite_by": 66.2,
-      "favorite_roster_id": 7,
-      "favorite_team": "San Carlos FC",
-      "matchup_id": 6,
-      "model": "Sleeper projected-optimal legal lineup Monte Carlo",
-      "optimal_lineup_one": [
-        "11576",
-        "11584",
-        "2216",
-        "6794",
-        "3214",
-        "12527",
-        "8148",
-        "7523"
-      ],
-      "optimal_lineup_two": [
-        "5995",
-        "6130",
-        "3634",
-        "4039",
-        "13273",
-        "6865",
-        "8676",
-        "3163"
-      ],
-      "over_under": 182.0,
-      "projected_margin": 66.0,
-      "projected_score_one": 123.9,
-      "projected_score_two": 57.9,
-      "projected_total": 181.8,
-      "projection_fetched_at": "2026-12-08T20:49:25-05:00",
-      "projection_source": "Sleeper weekly projections scored with league settings",
-      "roster_one": 7,
-      "roster_two": 10,
-      "simulated_margin": 66.2,
-      "simulations": 10000,
-      "spread": 66.0,
-      "team_one": "San Carlos FC",
-      "team_two": "The #1 Loser",
-      "uncertainty_note": "Experimental independent-player normal draws with positional heuristic volatility; no calibrated player/game correlations. Reserve, taxi, and known unavailable players excluded.",
-      "week": 14,
-      "win_probability_one": 100.0
-    }
-  ]
+  "weekly_matchup_forecast": []
 }
