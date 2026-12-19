@@ -1,9 +1,9 @@
 {
-  "last_discord_published_at": "2026-12-13T08:53:56-05:00",
-  "last_discord_published_key": "2026-week-14-sat-2026-12-12",
+  "last_discord_published_at": "2026-12-19T15:12:41-05:00",
+  "last_discord_published_key": "2026-week-15-sat-2026-12-19",
   "last_email_published_at": "2026-12-16T02:40:54-05:00",
   "last_email_published_key": "2026-week-15-sat-2026-12-12",
-  "last_ranking_published_at": "2026-12-16T02:40:54-05:00",
+  "last_ranking_published_at": "2026-12-19T15:12:41-05:00",
   "league_id": "1339055357728686080",
   "rank_by_roster_id": {
     "1": 14,
@@ -20,8 +20,8 @@
     "5": 13,
     "6": 4,
     "7": 11,
-    "8": 1,
-    "9": 2
+    "8": 2,
+    "9": 1
   },
   "version": 2
 }
