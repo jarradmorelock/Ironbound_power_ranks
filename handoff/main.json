@@ -11,10 +11,10 @@
       "components": {
         "market_percentile": 65.0,
         "market_points": 8.12,
-        "ros_scoring_percentile": 93.3,
-        "ros_scoring_points": 11.67,
-        "ros_starters_percentile": 93.3,
-        "ros_starters_points": 11.67,
+        "ros_scoring_percentile": 100.0,
+        "ros_scoring_points": 12.5,
+        "ros_starters_percentile": 100.0,
+        "ros_starters_points": 12.5,
         "season_results_percentile": 98.3,
         "season_results_points": 73.75,
         "weights": {
@@ -28,17 +28,17 @@
       "previous_rank": 1,
       "rank": 1,
       "roster_id": 8,
-      "score": 93.5,
+      "score": 94.4,
       "team": "Madtown Coyotes"
     },
     {
       "components": {
         "market_percentile": 41.7,
         "market_points": 5.21,
-        "ros_scoring_percentile": 100.0,
-        "ros_scoring_points": 12.5,
-        "ros_starters_percentile": 100.0,
-        "ros_starters_points": 12.5,
+        "ros_scoring_percentile": 93.3,
+        "ros_scoring_points": 11.67,
+        "ros_starters_percentile": 93.3,
+        "ros_starters_points": 11.67,
         "season_results_percentile": 91.7,
         "season_results_points": 68.75,
         "weights": {
@@ -52,17 +52,17 @@
       "previous_rank": 2,
       "rank": 2,
       "roster_id": 1,
-      "score": 86.5,
+      "score": 85.6,
       "team": "The Buckaneers"
     },
     {
       "components": {
-        "market_percentile": 35.0,
-        "market_points": 4.38,
-        "ros_scoring_percentile": 73.3,
-        "ros_scoring_points": 9.17,
-        "ros_starters_percentile": 73.3,
-        "ros_starters_points": 9.17,
+        "market_percentile": 36.7,
+        "market_points": 4.58,
+        "ros_scoring_percentile": 80.0,
+        "ros_scoring_points": 10.0,
+        "ros_starters_percentile": 80.0,
+        "ros_starters_points": 10.0,
         "season_results_percentile": 85.0,
         "season_results_points": 63.75,
         "weights": {
@@ -72,41 +72,17 @@
           "season_results": 0.75
         }
       },
-      "movement": 2,
-      "previous_rank": 5,
+      "movement": 0,
+      "previous_rank": 3,
       "rank": 3,
       "roster_id": 15,
-      "score": 77.3,
+      "score": 78.3,
       "team": "The Night Sky Hellhawks"
     },
     {
       "components": {
-        "market_percentile": 55.0,
-        "market_points": 6.88,
-        "ros_scoring_percentile": 80.0,
-        "ros_scoring_points": 10.0,
-        "ros_starters_percentile": 80.0,
-        "ros_starters_points": 10.0,
-        "season_results_percentile": 75.0,
-        "season_results_points": 56.25,
-        "weights": {
-          "market": 0.125,
-          "ros_scoring": 0.125,
-          "ros_starters": 0.125,
-          "season_results": 0.75
-        }
-      },
-      "movement": 0,
-      "previous_rank": 4,
-      "rank": 4,
-      "roster_id": 3,
-      "score": 73.1,
-      "team": "At least I have chicken"
-    },
-    {
-      "components": {
-        "market_percentile": 41.7,
-        "market_points": 5.21,
+        "market_percentile": 35.0,
+        "market_points": 4.38,
         "ros_scoring_percentile": 53.3,
         "ros_scoring_points": 6.67,
         "ros_starters_percentile": 53.3,
@@ -120,12 +96,36 @@
           "season_results": 0.75
         }
       },
-      "movement": -2,
-      "previous_rank": 3,
-      "rank": 5,
+      "movement": 0,
+      "previous_rank": 4,
+      "rank": 4,
       "roster_id": 7,
-      "score": 71.9,
+      "score": 71.0,
       "team": "San Carlos FC"
+    },
+    {
+      "components": {
+        "market_percentile": 51.7,
+        "market_points": 6.46,
+        "ros_scoring_percentile": 40.0,
+        "ros_scoring_points": 5.0,
+        "ros_starters_percentile": 40.0,
+        "ros_starters_points": 5.0,
+        "season_results_percentile": 75.0,
+        "season_results_points": 56.25,
+        "weights": {
+          "market": 0.125,
+          "ros_scoring": 0.125,
+          "ros_starters": 0.125,
+          "season_results": 0.75
+        }
+      },
+      "movement": 0,
+      "previous_rank": 5,
+      "rank": 5,
+      "roster_id": 3,
+      "score": 67.7,
+      "team": "At least I have chicken"
     },
     {
       "components": {
@@ -153,12 +153,12 @@
     },
     {
       "components": {
-        "market_percentile": 35.0,
-        "market_points": 4.38,
-        "ros_scoring_percentile": 66.7,
-        "ros_scoring_points": 8.33,
-        "ros_starters_percentile": 66.7,
-        "ros_starters_points": 8.33,
+        "market_percentile": 38.3,
+        "market_points": 4.79,
+        "ros_scoring_percentile": 73.3,
+        "ros_scoring_points": 9.17,
+        "ros_starters_percentile": 73.3,
+        "ros_starters_points": 9.17,
         "season_results_percentile": 58.3,
         "season_results_points": 43.75,
         "weights": {
@@ -168,21 +168,21 @@
           "season_results": 0.75
         }
       },
-      "movement": 1,
-      "previous_rank": 8,
+      "movement": 0,
+      "previous_rank": 7,
       "rank": 7,
       "roster_id": 9,
-      "score": 56.5,
+      "score": 57.7,
       "team": "Scenic City Beavers"
     },
     {
       "components": {
         "market_percentile": 61.7,
         "market_points": 7.71,
-        "ros_scoring_percentile": 46.7,
-        "ros_scoring_points": 5.83,
-        "ros_starters_percentile": 46.7,
-        "ros_starters_points": 5.83,
+        "ros_scoring_percentile": 66.7,
+        "ros_scoring_points": 8.33,
+        "ros_starters_percentile": 66.7,
+        "ros_starters_points": 8.33,
         "season_results_percentile": 53.3,
         "season_results_points": 40.0,
         "weights": {
@@ -192,11 +192,11 @@
           "season_results": 0.75
         }
       },
-      "movement": 1,
-      "previous_rank": 9,
+      "movement": 0,
+      "previous_rank": 8,
       "rank": 8,
       "roster_id": 11,
-      "score": 53.5,
+      "score": 56.0,
       "team": "The Baratheon Nail-Biters"
     },
     {
@@ -216,8 +216,8 @@
           "season_results": 0.75
         }
       },
-      "movement": 1,
-      "previous_rank": 10,
+      "movement": 0,
+      "previous_rank": 9,
       "rank": 9,
       "roster_id": 14,
       "score": 50.8,
@@ -240,8 +240,8 @@
           "season_results": 0.75
         }
       },
-      "movement": -3,
-      "previous_rank": 7,
+      "movement": 0,
+      "previous_rank": 10,
       "rank": 10,
       "roster_id": 6,
       "score": 49.6,
@@ -249,12 +249,12 @@
     },
     {
       "components": {
-        "market_percentile": 50.0,
-        "market_points": 6.25,
-        "ros_scoring_percentile": 40.0,
-        "ros_scoring_points": 5.0,
-        "ros_starters_percentile": 40.0,
-        "ros_starters_points": 5.0,
+        "market_percentile": 53.3,
+        "market_points": 6.67,
+        "ros_scoring_percentile": 46.7,
+        "ros_scoring_points": 5.83,
+        "ros_starters_percentile": 46.7,
+        "ros_starters_points": 5.83,
         "season_results_percentile": 29.2,
         "season_results_points": 21.88,
         "weights": {
@@ -264,21 +264,21 @@
           "season_results": 0.75
         }
       },
-      "movement": 1,
-      "previous_rank": 12,
+      "movement": 0,
+      "previous_rank": 11,
       "rank": 11,
       "roster_id": 12,
-      "score": 33.1,
+      "score": 34.4,
       "team": "Blue Moose"
     },
     {
       "components": {
-        "market_percentile": 38.3,
-        "market_points": 4.79,
-        "ros_scoring_percentile": 10.0,
-        "ros_scoring_points": 1.25,
-        "ros_starters_percentile": 10.0,
-        "ros_starters_points": 1.25,
+        "market_percentile": 40.0,
+        "market_points": 5.0,
+        "ros_scoring_percentile": 13.3,
+        "ros_scoring_points": 1.67,
+        "ros_starters_percentile": 13.3,
+        "ros_starters_points": 1.67,
         "season_results_percentile": 30.0,
         "season_results_points": 22.5,
         "weights": {
@@ -288,21 +288,21 @@
           "season_results": 0.75
         }
       },
-      "movement": -1,
-      "previous_rank": 11,
+      "movement": 0,
+      "previous_rank": 12,
       "rank": 12,
       "roster_id": 4,
-      "score": 28.5,
+      "score": 29.2,
       "team": "Granite Mountain Drakes"
     },
     {
       "components": {
         "market_percentile": 56.7,
         "market_points": 7.08,
-        "ros_scoring_percentile": 10.0,
-        "ros_scoring_points": 1.25,
-        "ros_starters_percentile": 10.0,
-        "ros_starters_points": 1.25,
+        "ros_scoring_percentile": 20.0,
+        "ros_scoring_points": 2.5,
+        "ros_starters_percentile": 20.0,
+        "ros_starters_points": 2.5,
         "season_results_percentile": 20.8,
         "season_results_points": 15.62,
         "weights": {
@@ -316,37 +316,13 @@
       "previous_rank": 13,
       "rank": 13,
       "roster_id": 16,
-      "score": 24.0,
+      "score": 25.2,
       "team": "The Mad Hatters FC"
     },
     {
       "components": {
-        "market_percentile": 43.3,
-        "market_points": 5.42,
-        "ros_scoring_percentile": 20.0,
-        "ros_scoring_points": 2.5,
-        "ros_starters_percentile": 20.0,
-        "ros_starters_points": 2.5,
-        "season_results_percentile": 11.7,
-        "season_results_points": 8.75,
-        "weights": {
-          "market": 0.125,
-          "ros_scoring": 0.125,
-          "ros_starters": 0.125,
-          "season_results": 0.75
-        }
-      },
-      "movement": 2,
-      "previous_rank": 16,
-      "rank": 14,
-      "roster_id": 10,
-      "score": 16.7,
-      "team": "The #1 Loser"
-    },
-    {
-      "components": {
-        "market_percentile": 63.3,
-        "market_points": 7.92,
+        "market_percentile": 65.0,
+        "market_points": 8.12,
         "ros_scoring_percentile": 26.7,
         "ros_scoring_points": 3.33,
         "ros_starters_percentile": 26.7,
@@ -360,17 +336,41 @@
           "season_results": 0.75
         }
       },
-      "movement": -1,
+      "movement": 0,
       "previous_rank": 14,
-      "rank": 15,
+      "rank": 14,
       "roster_id": 13,
-      "score": 15.0,
+      "score": 15.2,
       "team": "Mormonts of Bear Island"
     },
     {
       "components": {
-        "market_percentile": 30.0,
-        "market_points": 3.75,
+        "market_percentile": 43.3,
+        "market_points": 5.42,
+        "ros_scoring_percentile": 6.7,
+        "ros_scoring_points": 0.83,
+        "ros_starters_percentile": 6.7,
+        "ros_starters_points": 0.83,
+        "season_results_percentile": 11.7,
+        "season_results_points": 8.75,
+        "weights": {
+          "market": 0.125,
+          "ros_scoring": 0.125,
+          "ros_starters": 0.125,
+          "season_results": 0.75
+        }
+      },
+      "movement": 0,
+      "previous_rank": 15,
+      "rank": 15,
+      "roster_id": 10,
+      "score": 15.0,
+      "team": "The #1 Loser"
+    },
+    {
+      "components": {
+        "market_percentile": 28.3,
+        "market_points": 3.54,
         "ros_scoring_percentile": 0.0,
         "ros_scoring_points": 0.0,
         "ros_starters_percentile": 0.0,
@@ -384,11 +384,11 @@
           "season_results": 0.75
         }
       },
-      "movement": -1,
-      "previous_rank": 15,
+      "movement": 0,
+      "previous_rank": 16,
       "rank": 16,
       "roster_id": 2,
-      "score": 8.8,
+      "score": 8.5,
       "team": "Pikeville Strip Miners"
     }
   ],
@@ -397,7 +397,7 @@
       "bye": 100.0,
       "championship": 34.9,
       "division": 0.0,
-      "final": 60.8,
+      "final": 63.1,
       "playoff": 100.0,
       "projected_record": "13-1",
       "roster_id": 8,
@@ -405,9 +405,9 @@
     },
     {
       "bye": 0.0,
-      "championship": 16.7,
+      "championship": 17.9,
       "division": 0.0,
-      "final": 33.1,
+      "final": 34.4,
       "playoff": 100.0,
       "projected_record": "10-4",
       "roster_id": 1,
@@ -415,9 +415,9 @@
     },
     {
       "bye": 0.0,
-      "championship": 13.1,
+      "championship": 13.8,
       "division": 0.0,
-      "final": 26.5,
+      "final": 28.7,
       "playoff": 100.0,
       "projected_record": "9-5",
       "roster_id": 15,
@@ -425,23 +425,23 @@
     },
     {
       "bye": 0.0,
-      "championship": 8.8,
+      "championship": 11.4,
       "division": 0.0,
-      "final": 20.0,
-      "playoff": 100.0,
-      "projected_record": "9-5",
-      "roster_id": 3,
-      "team": "At least I have chicken"
-    },
-    {
-      "bye": 0.0,
-      "championship": 11.5,
-      "division": 0.0,
-      "final": 24.9,
+      "final": 23.8,
       "playoff": 100.0,
       "projected_record": "9-5",
       "roster_id": 7,
       "team": "San Carlos FC"
+    },
+    {
+      "bye": 0.0,
+      "championship": 6.9,
+      "division": 0.0,
+      "final": 16.3,
+      "playoff": 100.0,
+      "projected_record": "9-5",
+      "roster_id": 3,
+      "team": "At least I have chicken"
     },
     {
       "bye": 0.0,
@@ -455,9 +455,9 @@
     },
     {
       "bye": 0.0,
-      "championship": 8.7,
+      "championship": 9.9,
       "division": 0.0,
-      "final": 20.8,
+      "final": 21.6,
       "playoff": 100.0,
       "projected_record": "8-6",
       "roster_id": 9,
@@ -485,9 +485,9 @@
     },
     {
       "bye": 0.0,
-      "championship": 6.3,
+      "championship": 5.3,
       "division": 0.0,
-      "final": 13.8,
+      "final": 12.1,
       "playoff": 100.0,
       "projected_record": "8-6",
       "roster_id": 6,
@@ -530,8 +530,8 @@
       "final": 0.0,
       "playoff": 0.0,
       "projected_record": "3-11",
-      "roster_id": 10,
-      "team": "The #1 Loser"
+      "roster_id": 13,
+      "team": "Mormonts of Bear Island"
     },
     {
       "bye": 0.0,
@@ -540,8 +540,8 @@
       "final": 0.0,
       "playoff": 0.0,
       "projected_record": "3-11",
-      "roster_id": 13,
-      "team": "Mormonts of Bear Island"
+      "roster_id": 10,
+      "team": "The #1 Loser"
     },
     {
       "bye": 0.0,
@@ -556,24 +556,24 @@
   ],
   "publication_assets": {
     "playoff_forecast": {
-      "bytes": 306152,
+      "bytes": 305121,
       "filename": "ironbound_weekly-playoff-forecast.png",
-      "generated_at": "2026-12-16T02:40:54-05:00",
+      "generated_at": "2026-12-22T16:24:59-05:00",
       "media_type": "image/png",
       "owner": "Ironbound_power_ranks",
       "placement_policy": "use supplied graphic unchanged",
       "repo_path": "handoff/assets/ironbound_weekly-playoff-forecast.png",
-      "sha256": "e448e0e7e1bc9873cf9cfb09c929e96eeeb9372c49e08d7e2e8ce750f2280e63"
+      "sha256": "5baa812fb88e552a3fd4d64d738316d294c0815f3e38476bced554a088e52dc7"
     },
     "power_rankings": {
-      "bytes": 318691,
+      "bytes": 314145,
       "filename": "ironbound_weekly-power-rankings.png",
-      "generated_at": "2026-12-16T02:40:54-05:00",
+      "generated_at": "2026-12-22T16:24:59-05:00",
       "media_type": "image/png",
       "owner": "Ironbound_power_ranks",
       "placement_policy": "use supplied graphic unchanged",
       "repo_path": "handoff/assets/ironbound_weekly-power-rankings.png",
-      "sha256": "0a95f9be5b064529150a4ba68f84e46727c77ac5a4e19c3c7f2ac6251f088303"
+      "sha256": "05ef1113fa0aa25d47e20dfed2bc2d6fb509568c2ceb79442d984073053e3ba8"
     }
   },
   "publication_key": "ironbound_weekly",
@@ -733,15 +733,15 @@
     ],
     "forecast_model": "Elo-adjusted Dynasty Daddy ROS",
     "forecast_simulations": 10000,
-    "generated_at": "2026-12-16T02:40:54-05:00",
+    "generated_at": "2026-12-22T16:24:59-05:00",
     "league_id": "1314016187998294016",
     "league_key": "main",
     "lineup_sources": [
       "Dynasty Daddy ROS"
     ],
     "producer": "Ironbound_power_ranks",
-    "ranking_week": 15,
-    "results_through_week": 14,
+    "ranking_week": 16,
+    "results_through_week": 15,
     "ros_projection_weeks": [],
     "season": 2026,
     "weekly_matchup_model": "",
