@@ -9,6 +9,30 @@
   "official_power_rankings": [
     {
       "components": {
+        "market_percentile": 50.0,
+        "market_points": 6.25,
+        "ros_scoring_percentile": 100.0,
+        "ros_scoring_points": 12.5,
+        "ros_starters_percentile": 100.0,
+        "ros_starters_points": 12.5,
+        "season_results_percentile": 96.7,
+        "season_results_points": 72.5,
+        "weights": {
+          "market": 0.125,
+          "ros_scoring": 0.125,
+          "ros_starters": 0.125,
+          "season_results": 0.75
+        }
+      },
+      "movement": 0,
+      "previous_rank": 1,
+      "rank": 1,
+      "roster_id": 8,
+      "score": 91.2,
+      "team": "The #1 Loser"
+    },
+    {
+      "components": {
         "market_percentile": 86.7,
         "market_points": 10.83,
         "ros_scoring_percentile": 86.7,
@@ -25,44 +49,20 @@
         }
       },
       "movement": 0,
-      "previous_rank": 1,
-      "rank": 1,
+      "previous_rank": 2,
+      "rank": 2,
       "roster_id": 9,
       "score": 91.0,
       "team": "Prescott Pussybacks"
     },
     {
       "components": {
-        "market_percentile": 51.7,
-        "market_points": 6.46,
+        "market_percentile": 40.0,
+        "market_points": 5.0,
         "ros_scoring_percentile": 93.3,
         "ros_scoring_points": 11.67,
         "ros_starters_percentile": 93.3,
         "ros_starters_points": 11.67,
-        "season_results_percentile": 96.7,
-        "season_results_points": 72.5,
-        "weights": {
-          "market": 0.125,
-          "ros_scoring": 0.125,
-          "ros_starters": 0.125,
-          "season_results": 0.75
-        }
-      },
-      "movement": 0,
-      "previous_rank": 2,
-      "rank": 2,
-      "roster_id": 8,
-      "score": 90.6,
-      "team": "The #1 Loser"
-    },
-    {
-      "components": {
-        "market_percentile": 40.0,
-        "market_points": 5.0,
-        "ros_scoring_percentile": 100.0,
-        "ros_scoring_points": 12.5,
-        "ros_starters_percentile": 100.0,
-        "ros_starters_points": 12.5,
         "season_results_percentile": 90.8,
         "season_results_points": 68.12,
         "weights": {
@@ -76,17 +76,17 @@
       "previous_rank": 3,
       "rank": 3,
       "roster_id": 4,
-      "score": 85.6,
+      "score": 84.8,
       "team": "The Blacksmith"
     },
     {
       "components": {
-        "market_percentile": 55.0,
-        "market_points": 6.88,
-        "ros_scoring_percentile": 66.7,
-        "ros_scoring_points": 8.33,
-        "ros_starters_percentile": 66.7,
-        "ros_starters_points": 8.33,
+        "market_percentile": 58.3,
+        "market_points": 7.29,
+        "ros_scoring_percentile": 73.3,
+        "ros_scoring_points": 9.17,
+        "ros_starters_percentile": 73.3,
+        "ros_starters_points": 9.17,
         "season_results_percentile": 75.0,
         "season_results_points": 56.25,
         "weights": {
@@ -100,17 +100,17 @@
       "previous_rank": 4,
       "rank": 4,
       "roster_id": 6,
-      "score": 71.5,
+      "score": 72.7,
       "team": "Walker Texas Ranger"
     },
     {
       "components": {
         "market_percentile": 55.0,
         "market_points": 6.88,
-        "ros_scoring_percentile": 73.3,
-        "ros_scoring_points": 9.17,
-        "ros_starters_percentile": 73.3,
-        "ros_starters_points": 9.17,
+        "ros_scoring_percentile": 66.7,
+        "ros_scoring_points": 8.33,
+        "ros_starters_percentile": 66.7,
+        "ros_starters_points": 8.33,
         "season_results_percentile": 73.3,
         "season_results_points": 55.0,
         "weights": {
@@ -124,17 +124,17 @@
       "previous_rank": 5,
       "rank": 5,
       "roster_id": 2,
-      "score": 71.0,
+      "score": 70.2,
       "team": "Dropswitch Legion MMXXVI"
     },
     {
       "components": {
-        "market_percentile": 38.3,
-        "market_points": 4.79,
-        "ros_scoring_percentile": 60.0,
-        "ros_scoring_points": 7.5,
-        "ros_starters_percentile": 60.0,
-        "ros_starters_points": 7.5,
+        "market_percentile": 35.0,
+        "market_points": 4.38,
+        "ros_scoring_percentile": 46.7,
+        "ros_scoring_points": 5.83,
+        "ros_starters_percentile": 46.7,
+        "ros_starters_points": 5.83,
         "season_results_percentile": 70.0,
         "season_results_points": 52.5,
         "weights": {
@@ -148,13 +148,13 @@
       "previous_rank": 6,
       "rank": 6,
       "roster_id": 3,
-      "score": 64.8,
+      "score": 62.7,
       "team": "🇵🇭 Barangay 828 🇺🇸"
     },
     {
       "components": {
-        "market_percentile": 53.3,
-        "market_points": 6.67,
+        "market_percentile": 51.7,
+        "market_points": 6.46,
         "ros_scoring_percentile": 80.0,
         "ros_scoring_points": 10.0,
         "ros_starters_percentile": 80.0,
@@ -172,17 +172,17 @@
       "previous_rank": 7,
       "rank": 7,
       "roster_id": 13,
-      "score": 61.0,
+      "score": 60.8,
       "team": "nkroeze20"
     },
     {
       "components": {
         "market_percentile": 51.7,
         "market_points": 6.46,
-        "ros_scoring_percentile": 46.7,
-        "ros_scoring_points": 5.83,
-        "ros_starters_percentile": 46.7,
-        "ros_starters_points": 5.83,
+        "ros_scoring_percentile": 60.0,
+        "ros_scoring_points": 7.5,
+        "ros_starters_percentile": 60.0,
+        "ros_starters_points": 7.5,
         "season_results_percentile": 55.8,
         "season_results_points": 41.88,
         "weights": {
@@ -196,7 +196,7 @@
       "previous_rank": 8,
       "rank": 8,
       "roster_id": 15,
-      "score": 54.2,
+      "score": 55.8,
       "team": "Rainman"
     },
     {
@@ -227,10 +227,10 @@
       "components": {
         "market_percentile": 55.0,
         "market_points": 6.88,
-        "ros_scoring_percentile": 26.7,
-        "ros_scoring_points": 3.33,
-        "ros_starters_percentile": 26.7,
-        "ros_starters_points": 3.33,
+        "ros_scoring_percentile": 20.0,
+        "ros_scoring_points": 2.5,
+        "ros_starters_percentile": 20.0,
+        "ros_starters_points": 2.5,
         "season_results_percentile": 37.5,
         "season_results_points": 28.12,
         "weights": {
@@ -240,21 +240,21 @@
           "season_results": 0.75
         }
       },
-      "movement": 0,
-      "previous_rank": 10,
+      "movement": 1,
+      "previous_rank": 11,
       "rank": 10,
       "roster_id": 14,
-      "score": 38.3,
+      "score": 37.5,
       "team": "Lemon scented Pearsall"
     },
     {
       "components": {
-        "market_percentile": 46.7,
-        "market_points": 5.83,
-        "ros_scoring_percentile": 40.0,
-        "ros_scoring_points": 5.0,
-        "ros_starters_percentile": 40.0,
-        "ros_starters_points": 5.0,
+        "market_percentile": 45.0,
+        "market_points": 5.62,
+        "ros_scoring_percentile": 33.3,
+        "ros_scoring_points": 4.17,
+        "ros_starters_percentile": 33.3,
+        "ros_starters_points": 4.17,
         "season_results_percentile": 35.8,
         "season_results_points": 26.87,
         "weights": {
@@ -264,11 +264,11 @@
           "season_results": 0.75
         }
       },
-      "movement": 0,
-      "previous_rank": 11,
+      "movement": -1,
+      "previous_rank": 10,
       "rank": 11,
       "roster_id": 7,
-      "score": 37.7,
+      "score": 36.7,
       "team": "send picks this way"
     },
     {
@@ -297,12 +297,12 @@
     },
     {
       "components": {
-        "market_percentile": 21.7,
-        "market_points": 2.71,
-        "ros_scoring_percentile": 20.0,
-        "ros_scoring_points": 2.5,
-        "ros_starters_percentile": 20.0,
-        "ros_starters_points": 2.5,
+        "market_percentile": 25.0,
+        "market_points": 3.12,
+        "ros_scoring_percentile": 26.7,
+        "ros_scoring_points": 3.33,
+        "ros_starters_percentile": 26.7,
+        "ros_starters_points": 3.33,
         "season_results_percentile": 20.8,
         "season_results_points": 15.62,
         "weights": {
@@ -316,17 +316,17 @@
       "previous_rank": 13,
       "rank": 13,
       "roster_id": 5,
-      "score": 20.8,
+      "score": 22.1,
       "team": "Campbell's Kneecap Soup"
     },
     {
       "components": {
-        "market_percentile": 40.0,
-        "market_points": 5.0,
-        "ros_scoring_percentile": 33.3,
-        "ros_scoring_points": 4.17,
-        "ros_starters_percentile": 33.3,
-        "ros_starters_points": 4.17,
+        "market_percentile": 41.7,
+        "market_points": 5.21,
+        "ros_scoring_percentile": 40.0,
+        "ros_scoring_points": 5.0,
+        "ros_starters_percentile": 40.0,
+        "ros_starters_points": 5.0,
         "season_results_percentile": 12.5,
         "season_results_points": 9.38,
         "weights": {
@@ -340,7 +340,7 @@
       "previous_rank": 14,
       "rank": 14,
       "roster_id": 1,
-      "score": 18.5,
+      "score": 19.6,
       "team": "The Mus𝐂𝐀𝐓eers"
     },
     {
@@ -394,20 +394,10 @@
   ],
   "playoff_odds": [
     {
-      "bye": 0.0,
-      "championship": 19.9,
-      "division": 0.0,
-      "final": 39.3,
-      "playoff": 100.0,
-      "projected_record": "11-3",
-      "roster_id": 9,
-      "team": "Prescott Pussybacks"
-    },
-    {
       "bye": 100.0,
-      "championship": 32.0,
+      "championship": 27.6,
       "division": 0.0,
-      "final": 58.6,
+      "final": 53.5,
       "playoff": 100.0,
       "projected_record": "12-2",
       "roster_id": 8,
@@ -415,9 +405,19 @@
     },
     {
       "bye": 0.0,
-      "championship": 15.6,
+      "championship": 29.5,
       "division": 0.0,
-      "final": 29.6,
+      "final": 56.7,
+      "playoff": 100.0,
+      "projected_record": "11-3",
+      "roster_id": 9,
+      "team": "Prescott Pussybacks"
+    },
+    {
+      "bye": 0.0,
+      "championship": 0.0,
+      "division": 0.0,
+      "final": 0.0,
       "playoff": 100.0,
       "projected_record": "11-3",
       "roster_id": 4,
@@ -425,9 +425,9 @@
     },
     {
       "bye": 0.0,
-      "championship": 10.3,
+      "championship": 19.9,
       "division": 0.0,
-      "final": 22.0,
+      "final": 43.3,
       "playoff": 100.0,
       "projected_record": "10-4",
       "roster_id": 6,
@@ -435,9 +435,9 @@
     },
     {
       "bye": 0.0,
-      "championship": 8.1,
+      "championship": 0.0,
       "division": 0.0,
-      "final": 18.5,
+      "final": 0.0,
       "playoff": 100.0,
       "projected_record": "10-4",
       "roster_id": 2,
@@ -445,9 +445,9 @@
     },
     {
       "bye": 0.0,
-      "championship": 10.5,
+      "championship": 23.0,
       "division": 0.0,
-      "final": 22.1,
+      "final": 46.5,
       "playoff": 100.0,
       "projected_record": "10-4",
       "roster_id": 3,
@@ -455,9 +455,9 @@
     },
     {
       "bye": 0.0,
-      "championship": 3.7,
+      "championship": 0.0,
       "division": 0.0,
-      "final": 10.0,
+      "final": 0.0,
       "playoff": 100.0,
       "projected_record": "8-6",
       "roster_id": 13,
@@ -556,24 +556,24 @@
   ],
   "publication_assets": {
     "playoff_forecast": {
-      "bytes": 303378,
+      "bytes": 306094,
       "filename": "unbound_weekly-playoff-forecast.png",
-      "generated_at": "2026-12-22T16:24:59-05:00",
+      "generated_at": "2026-12-29T17:10:44-05:00",
       "media_type": "image/png",
       "owner": "Ironbound_power_ranks",
       "placement_policy": "use supplied graphic unchanged",
       "repo_path": "handoff/assets/unbound_weekly-playoff-forecast.png",
-      "sha256": "030964b0b037c3df564229d30b0ac484e5051e52ed170ea389730fc83b591c9d"
+      "sha256": "7288cb2d01c3e73754b774e4260f7b9b453671a547f18dcaacbcb15b11e2d6bf"
     },
     "power_rankings": {
-      "bytes": 310955,
+      "bytes": 309476,
       "filename": "unbound_weekly-power-rankings.png",
-      "generated_at": "2026-12-22T16:24:59-05:00",
+      "generated_at": "2026-12-29T17:10:44-05:00",
       "media_type": "image/png",
       "owner": "Ironbound_power_ranks",
       "placement_policy": "use supplied graphic unchanged",
       "repo_path": "handoff/assets/unbound_weekly-power-rankings.png",
-      "sha256": "2e6fc8289288cc9da1a15202cbae269531fad55773801cefdedaaa537d28e786"
+      "sha256": "00acb07b0eab449dc3be141d02d5e75774bfb7036a4366cf4d7879f0d3ab58c2"
     }
   },
   "publication_key": "unbound_weekly",
@@ -733,17 +733,16 @@
     ],
     "forecast_model": "Elo-adjusted Sleeper ROS scoring projections",
     "forecast_simulations": 10000,
-    "generated_at": "2026-12-22T16:24:59-05:00",
+    "generated_at": "2026-12-29T17:10:44-05:00",
     "league_id": "1339055357728686080",
     "league_key": "free",
     "lineup_sources": [
       "Sleeper ROS scoring projections"
     ],
     "producer": "Ironbound_power_ranks",
-    "ranking_week": 16,
-    "results_through_week": 15,
+    "ranking_week": 17,
+    "results_through_week": 16,
     "ros_projection_weeks": [
-      16,
       17
     ],
     "season": 2026,
